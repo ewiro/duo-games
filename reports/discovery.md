@@ -1,25 +1,25 @@
 # Steam 候选覆盖报告
 
-扫描日期：2026-11-23（Asia/Shanghai）。
+扫描日期：2026-11-30（Asia/Shanghai）。
 
-每个入口抽样前 100 条；多入口合并去重发现 659 款，本次新增 32 款。扫描是抽样防遗漏，不代表覆盖所有 Steam 游戏。
+每个入口抽样前 100 条；多入口合并去重发现 648 款，本次新增 32 款。扫描是抽样防遗漏，不代表覆盖所有 Steam 游戏。
 
-台账共 976 款：正式收录 96 款，待核验 878 款，已排除 2 款。
+台账共 1008 款：正式收录 96 款，待核验 910 款，已排除 2 款。
 
 类型标签只是发现线索；轻恐怖入口也可能返回重度恐怖作品，欢乐入口也不保证适合两人。待核验候选不出现在正式页面；已有排除状态与理由保持不变。
 
 | 入口 | 状态 | 抽样数 | Steam 入口总数 |
 | --- | --- | ---: | ---: |
-| [双人合作](https://store.steampowered.com/search/results/?query=&start=0&count=50&category1=998&infinite=1&cc=cn&l=english&tags=1685&term=two) | 成功 | 98 | 7216 |
-| [在线合作](https://store.steampowered.com/search/results/?query=&start=0&count=50&category1=998&infinite=1&cc=cn&l=english&tags=3843) | 成功 | 100 | 12138 |
-| [本地合作](https://store.steampowered.com/search/results/?query=&start=0&count=50&category1=998&infinite=1&cc=cn&l=english&tags=3841) | 成功 | 100 | 5510 |
-| [双人解谜](https://store.steampowered.com/search/results/?query=&start=0&count=50&category1=998&infinite=1&cc=cn&l=english&tags=1685%2C1664) | 成功 | 100 | 1692 |
-| [双人对抗](https://store.steampowered.com/search/results/?query=&start=0&count=50&category1=998&infinite=1&cc=cn&l=english&tags=1775%2C7368) | 成功 | 100 | 3609 |
-| [欢乐游戏](https://store.steampowered.com/search/results/?query=&start=0&count=50&category1=998&infinite=1&cc=cn&l=english&tags=3859%2C4136) | 成功 | 100 | 5966 |
-| [轻恐怖合作](https://store.steampowered.com/search/results/?query=&start=0&count=50&category1=998&infinite=1&cc=cn&l=english&tags=1685%2C1667) | 成功 | 100 | 2289 |
-| [热销游戏](https://store.steampowered.com/search/results/?query=&start=0&count=50&category1=998&infinite=1&cc=cn&l=english&filter=topsellers) | 成功 | 100 | 6510 |
-| [热门新品](https://store.steampowered.com/search/results/?query=&start=0&count=50&category1=998&infinite=1&cc=cn&l=english&filter=popularnew) | 成功 | 100 | 370 |
-| [热门愿望单](https://store.steampowered.com/search/results/?query=&start=0&count=50&category1=998&infinite=1&cc=cn&l=english&filter=popularwishlist) | 成功 | 100 | 5282 |
+| [双人合作](https://store.steampowered.com/search/results/?query=&start=0&count=50&category1=998&infinite=1&cc=cn&l=english&tags=1685&term=two) | 成功 | 98 | 7288 |
+| [在线合作](https://store.steampowered.com/search/results/?query=&start=0&count=50&category1=998&infinite=1&cc=cn&l=english&tags=3843) | 成功 | 100 | 12305 |
+| [本地合作](https://store.steampowered.com/search/results/?query=&start=0&count=50&category1=998&infinite=1&cc=cn&l=english&tags=3841) | 成功 | 100 | 5546 |
+| [双人解谜](https://store.steampowered.com/search/results/?query=&start=0&count=50&category1=998&infinite=1&cc=cn&l=english&tags=1685%2C1664) | 成功 | 100 | 1697 |
+| [双人对抗](https://store.steampowered.com/search/results/?query=&start=0&count=50&category1=998&infinite=1&cc=cn&l=english&tags=1775%2C7368) | 成功 | 100 | 3627 |
+| [欢乐游戏](https://store.steampowered.com/search/results/?query=&start=0&count=50&category1=998&infinite=1&cc=cn&l=english&tags=3859%2C4136) | 成功 | 100 | 6035 |
+| [轻恐怖合作](https://store.steampowered.com/search/results/?query=&start=0&count=50&category1=998&infinite=1&cc=cn&l=english&tags=1685%2C1667) | 成功 | 100 | 2309 |
+| [热销游戏](https://store.steampowered.com/search/results/?query=&start=0&count=50&category1=998&infinite=1&cc=cn&l=english&filter=topsellers) | 成功 | 100 | 6563 |
+| [热门新品](https://store.steampowered.com/search/results/?query=&start=0&count=50&category1=998&infinite=1&cc=cn&l=english&filter=popularnew) | 成功 | 100 | 391 |
+| [热门愿望单](https://store.steampowered.com/search/results/?query=&start=0&count=50&category1=998&infinite=1&cc=cn&l=english&filter=popularwishlist) | 成功 | 100 | 5255 |
 
 ## 人工审核顺序
 
@@ -30,35 +30,35 @@
 
 ## 本次新增候选（最多展示 40 条，完整清单在 data/candidates.tsv）
 
-- [Call of Duty®: Black Ops Cold War](https://store.steampowered.com/app/1985810/) — 在线合作、热销游戏
-- [Call of Duty®: Black Ops 6](https://store.steampowered.com/app/4384550/) — 在线合作、热销游戏
-- [Gold Miner: Party Rush](https://store.steampowered.com/app/4815320/) — 在线合作、本地合作、双人对抗、欢乐游戏、热销游戏
-- [Need for Speed™ Heat](https://store.steampowered.com/app/1222680/) — 在线合作、热销游戏
-- [Scam With Your Friends](https://store.steampowered.com/app/4954910/) — 在线合作
-- [Dead Space™ 2](https://store.steampowered.com/app/47780/) — 双人合作、轻恐怖合作
-- [TT Isle of Man: Ride on the Edge 2](https://store.steampowered.com/app/1082180/) — 双人合作
-- [Saints Row 2](https://store.steampowered.com/app/9480/) — 双人合作
-- [Capcom Fighting Collection 2](https://store.steampowered.com/app/2400430/) — 双人合作
-- [Supreme Commander 2](https://store.steampowered.com/app/40100/) — 双人合作
-- [Gears 5](https://store.steampowered.com/app/1097840/) — 本地合作、轻恐怖合作
-- [Rotwood](https://store.steampowered.com/app/2015270/) — 本地合作
-- [Silver Service: Tidy Up the Grand Buffet](https://store.steampowered.com/app/5413320/) — 双人解谜
-- [Garfield Lasagna Party](https://store.steampowered.com/app/2008410/) — 双人对抗
-- [Conquest of Elysium 5](https://store.steampowered.com/app/1606340/) — 双人对抗
-- [Crime Boss: Rockay City](https://store.steampowered.com/app/2933080/) — 欢乐游戏
-- [Battlefield™ V](https://store.steampowered.com/app/1238810/) — 热销游戏、热门新品
-- [FINAL FANTASY VII REBIRTH](https://store.steampowered.com/app/2909400/) — 热销游戏、热门新品
-- [DEATH STRANDING 2: ON THE BEACH](https://store.steampowered.com/app/3280350/) — 热销游戏、热门新品
-- [Battlefield™ 1](https://store.steampowered.com/app/1238840/) — 热销游戏、热门新品
-- [Battlefield™ 2042](https://store.steampowered.com/app/1517290/) — 热销游戏
-- [NINJA GAIDEN 4](https://store.steampowered.com/app/2627260/) — 热销游戏、热门新品
-- [Dead Space](https://store.steampowered.com/app/1693980/) — 热销游戏
-- [Marvel’s Spider-Man: Miles Morales](https://store.steampowered.com/app/1817190/) — 热销游戏
-- [Here Comes the Horde](https://store.steampowered.com/app/5066010/) — 热销游戏
-- [Metro Exodus](https://store.steampowered.com/app/412020/) — 热销游戏
-- [God of War](https://store.steampowered.com/app/1593500/) — 热销游戏、热门新品
-- [Horizon Forbidden West™ Complete Edition](https://store.steampowered.com/app/2420110/) — 热销游戏
-- [DEATH STRANDING DIRECTOR'S CUT](https://store.steampowered.com/app/1850570/) — 热销游戏
-- [Dead Space™ 3](https://store.steampowered.com/app/1238060/) — 轻恐怖合作
-- [I Have No Change](https://store.steampowered.com/app/3426150/) — 热门愿望单
-- [The Sims™ 4](https://store.steampowered.com/app/1222670/) — 热门新品
+- [No Asteroids](https://store.steampowered.com/app/5527800/) — 在线合作、欢乐游戏、热销游戏、热门新品
+- [SHRED A BILLION](https://store.steampowered.com/app/5472080/) — 在线合作
+- [Assetto Corsa Competizione](https://store.steampowered.com/app/805550/) — 在线合作
+- [Goobies 2](https://store.steampowered.com/app/3565090/) — 双人合作
+- [Battlefleet Gothic: Armada 2](https://store.steampowered.com/app/573100/) — 双人合作
+- [Terminus: Zombie Survivors 2](https://store.steampowered.com/app/4416380/) — 双人合作
+- [Pixel Gun 2](https://store.steampowered.com/app/3456950/) — 双人合作
+- [Circle Empires 2](https://store.steampowered.com/app/3093020/) — 双人合作
+- [Sniper: Ghost Warrior 2](https://store.steampowered.com/app/34870/) — 双人合作
+- [Ultimate Fishing® Simulator 2](https://store.steampowered.com/app/1136380/) — 双人合作
+- [Door Kickers: Action Squad](https://store.steampowered.com/app/686200/) — 本地合作
+- [Rayman Legends Retold](https://store.steampowered.com/app/4084710/) — 本地合作
+- [The LEGO® NINJAGO® Movie Video Game](https://store.steampowered.com/app/640590/) — 本地合作
+- [Me and You](https://store.steampowered.com/app/4933500/) — 本地合作、双人解谜
+- [Nine Parchments](https://store.steampowered.com/app/471550/) — 本地合作
+- [Split Brain Samsara](https://store.steampowered.com/app/4370210/) — 双人解谜
+- [Door Kickers](https://store.steampowered.com/app/248610/) — 双人解谜
+- [Strange Brigade](https://store.steampowered.com/app/312670/) — 双人解谜
+- [Monster Energy Supercross - The Official Videogame 6](https://store.steampowered.com/app/2058750/) — 双人对抗
+- [Shark Mart](https://store.steampowered.com/app/4704000/) — 欢乐游戏
+- [One More Lawn](https://store.steampowered.com/app/5378110/) — 欢乐游戏
+- [Grave Mistakes](https://store.steampowered.com/app/4635290/) — 欢乐游戏、轻恐怖合作
+- [SILENT HILL f](https://store.steampowered.com/app/2947440/) — 热销游戏、热门新品
+- [Morimens](https://store.steampowered.com/app/3052450/) — 热销游戏
+- [SILENT HILL 2](https://store.steampowered.com/app/2124490/) — 热销游戏、热门新品
+- [Sakura Arms ~Radiant Duels~](https://store.steampowered.com/app/3446770/) — 热销游戏
+- [Hades II](https://store.steampowered.com/app/1145350/) — 热销游戏、热门新品
+- [Reshine](https://store.steampowered.com/app/4253570/) — 热销游戏
+- [Cities: Skylines](https://store.steampowered.com/app/255710/) — 热销游戏、热门新品
+- [Hades](https://store.steampowered.com/app/1145360/) — 热销游戏、热门新品
+- [lucky me](https://store.steampowered.com/app/5052710/) — 热销游戏
+- [Expedition: Into Darkness](https://store.steampowered.com/app/3126410/) — 热门愿望单
