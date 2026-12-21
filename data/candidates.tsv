@@ -1,836 +1,841 @@
 id	name	status	sources	firstSeen	lastSeen	reason
-440	Team Fortress 2	pending	双人合作、在线合作、欢乐游戏	2026-10-06	2026-12-14	
-500	Left 4 Dead	pending	轻恐怖合作	2026-10-06	2026-12-14	
-550	Left 4 Dead 2	pending	双人合作、合作射击、在线合作、本地合作、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-14	需补充两名真人与机器人完成战役的官方依据，并降低双人适配度。
-570	Dota 2	pending	双人合作、在线合作、热销游戏、热门新品	2026-10-06	2026-12-14	
-620	Portal 2	included	人工核验、双人合作、双人解谜	2026-10-06	2026-12-14	
-730	Counter-Strike 2	pending	双人合作、在线合作、热销游戏、热门新品	2026-10-06	2026-12-14	
-2630	Call of Duty® 2	pending	双人合作	2026-11-16	2026-12-14	
-4000	Garry's Mod	pending	在线合作、欢乐游戏	2026-10-06	2026-12-14	
-6060	STAR WARS™ Battlefront II (Classic, 2005)	pending	双人合作	2026-11-16	2026-12-14	
+440	Team Fortress 2	pending	双人合作、在线合作、欢乐游戏	2026-10-06	2026-12-21	
+500	Left 4 Dead	pending	轻恐怖合作	2026-10-06	2026-12-21	
+550	Left 4 Dead 2	pending	双人合作、合作射击、在线合作、本地合作、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-21	需补充两名真人与机器人完成战役的官方依据，并降低双人适配度。
+570	Dota 2	pending	双人合作、在线合作、热销游戏、热门新品	2026-10-06	2026-12-21	
+620	Portal 2	included	人工核验、双人合作、双人解谜	2026-10-06	2026-12-21	
+730	Counter-Strike 2	pending	双人合作、在线合作、热销游戏、热门新品	2026-10-06	2026-12-21	
+2630	Call of Duty® 2	pending	双人合作	2026-11-16	2026-12-21	
+4000	Garry's Mod	pending	在线合作、欢乐游戏	2026-10-06	2026-12-21	
+6060	STAR WARS™ Battlefront II (Classic, 2005)	pending	双人合作	2026-11-16	2026-12-21	
 9480	Saints Row 2	pending	双人合作	2026-11-23	2026-11-23	
-10090	Call of Duty: World at War	pending	轻恐怖合作	2026-10-06	2026-12-14	
+10090	Call of Duty: World at War	pending	轻恐怖合作	2026-10-06	2026-12-21	
 10680	Aliens vs. Predator™	pending	轻恐怖合作	2026-10-12	2026-10-12	
-12210	Grand Theft Auto IV: The Complete Edition	pending	欢乐游戏	2026-10-06	2026-12-14	
-15620	Warhammer 40,000: Dawn of War II - Anniversary Edition (Classic)	pending	双人合作	2026-12-07	2026-12-14	
-21690	Resident Evil 5	pending	本地合作、轻恐怖合作	2026-10-06	2026-12-14	
+12210	Grand Theft Auto IV: The Complete Edition	pending	欢乐游戏	2026-10-06	2026-12-21	
+15620	Warhammer 40,000: Dawn of War II - Anniversary Edition (Classic)	pending	双人合作	2026-12-07	2026-12-21	
+21690	Resident Evil 5	pending	本地合作、轻恐怖合作	2026-10-06	2026-12-21	
 34870	Sniper: Ghost Warrior 2	pending	双人合作	2026-11-30	2026-12-07	
-35700	Trine Enchanted Edition	pending	双人解谜、本地合作	2026-10-06	2026-12-14	
-35720	Trine 2: Complete Story	included	双人合作、双人解谜、本地合作	2026-10-06	2026-12-14	
+35700	Trine Enchanted Edition	pending	双人解谜、本地合作	2026-10-06	2026-12-21	
+35720	Trine 2: Complete Story	included	双人合作、双人解谜、本地合作	2026-10-06	2026-12-21	
 40100	Supreme Commander 2	pending	双人合作	2026-11-23	2026-11-23	
-42700	Call of Duty®: Black Ops	pending	轻恐怖合作	2026-10-06	2026-12-14	
-47780	Dead Space™ 2	pending	双人合作、轻恐怖合作	2026-11-23	2026-12-07	
-49520	Borderlands 2	included	双人合作、欢乐游戏	2026-10-06	2026-12-14	
+42700	Call of Duty®: Black Ops	pending	轻恐怖合作	2026-10-06	2026-12-21	
+47780	Dead Space™ 2	pending	双人合作、轻恐怖合作	2026-11-23	2026-12-21	
+49520	Borderlands 2	included	双人合作、欢乐游戏	2026-10-06	2026-12-21	
 94400	Nidhogg	pending	双人对抗	2026-10-06	2026-12-07	
-95400	ibb & obb	included	双人解谜	2026-10-06	2026-10-12	
-105600	Terraria	included	双人合作、在线合作、热销游戏、热门新品	2026-10-06	2026-12-14	
-108600	Project Zomboid	included	热销游戏、热门新品	2026-10-06	2026-12-14	
-200710	Torchlight II	pending	双人合作	2026-10-06	2026-12-14	
+95400	ibb & obb	included	双人解谜	2026-10-06	2026-12-21	
+105600	Terraria	included	双人合作、在线合作、热销游戏、热门新品	2026-10-06	2026-12-21	
+108600	Project Zomboid	included	热销游戏、热门新品	2026-10-06	2026-12-21	
+200710	Torchlight II	pending	双人合作	2026-10-06	2026-12-21	
 201790	Orcs Must Die! 2	included	人工核验	2026-10-06	2026-10-06	
 203160	Tomb Raider Game of the Year	pending	热销游戏	2026-10-26	2026-11-02	
-203770	Crusader Kings II	pending	双人合作	2026-11-16	2026-12-14	
-204360	Castle Crashers®	included	本地合作、欢乐游戏	2026-10-06	2026-12-14	
-206480	Dungeons & Dragons Online®	pending	双人解谜	2026-10-26	2026-12-14	
+203770	Crusader Kings II	pending	双人合作	2026-11-16	2026-12-21	
+204360	Castle Crashers®	included	本地合作、欢乐游戏	2026-10-06	2026-12-21	
+206480	Dungeons & Dragons Online®	pending	双人解谜	2026-10-26	2026-12-21	
 214510	LEGO® The Lord of the Rings™	pending	双人解谜	2026-10-19	2026-12-07	
-214950	Total War: ROME II - Emperor Edition	pending	双人合作	2026-10-06	2026-12-14	
-218230	PlanetSide 2	pending	双人合作	2026-11-16	2026-12-14	
-218620	PAYDAY 2	pending	双人合作、在线合作、欢乐游戏	2026-10-06	2026-12-14	
+214950	Total War: ROME II - Emperor Edition	pending	双人合作	2026-10-06	2026-12-21	
+218230	PlanetSide 2	pending	双人合作	2026-11-16	2026-12-21	
+218620	PAYDAY 2	pending	双人合作、在线合作、欢乐游戏	2026-10-06	2026-12-21	
 219740	Don't Starve	pending	热销游戏	2026-10-26	2026-10-26	
-221040	Resident Evil 6	pending	在线合作、本地合作、轻恐怖合作	2026-10-06	2026-12-14	
-221100	DayZ	pending	在线合作、轻恐怖合作	2026-10-06	2026-12-14	
-221380	Age of Empires II (Retired)	pending	双人合作	2026-11-09	2026-12-14	
+221040	Resident Evil 6	pending	在线合作、本地合作、轻恐怖合作	2026-10-06	2026-12-21	
+221100	DayZ	pending	在线合作、轻恐怖合作	2026-10-06	2026-12-21	
+221380	Age of Empires II (Retired)	pending	双人合作	2026-11-09	2026-12-21	
 222480	Resident Evil Revelations	pending	轻恐怖合作	2026-10-26	2026-12-14	
 225540	Just Cause™ 3	pending	欢乐游戏	2026-10-12	2026-11-30	
-227300	Euro Truck Simulator 2	pending	热销游戏、热门新品	2026-10-06	2026-12-14	
-230410	Warframe	pending	在线合作、热销游戏、热门新品	2026-10-06	2026-12-14	
-231430	Company of Heroes 2	pending	双人合作	2026-10-06	2026-12-14	
-232090	Killing Floor 2	pending	双人合作、轻恐怖合作	2026-10-06	2026-12-14	
-232890	Stronghold Crusader 2	pending	双人合作	2026-11-16	2026-12-14	
-233450	Prison Architect	pending	欢乐游戏	2026-10-06	2026-11-30	
-234670	NARUTO SHIPPUDEN: Ultimate Ninja STORM 3 Full Burst HD	pending	双人对抗	2026-11-02	2026-12-14	
-236390	War Thunder	pending	热销游戏、热门新品	2026-10-12	2026-12-14	
-236430	DARK SOULS™ II	pending	双人合作	2026-10-06	2026-12-14	
-238320	Outlast	pending	热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-14	
-238370	Magicka 2	pending	双人合作、双人对抗、本地合作	2026-11-16	2026-12-07	
+227300	Euro Truck Simulator 2	pending	热销游戏、热门新品	2026-10-06	2026-12-21	
+230410	Warframe	pending	在线合作、热销游戏、热门新品	2026-10-06	2026-12-21	
+231430	Company of Heroes 2	pending	双人合作	2026-10-06	2026-12-21	
+232090	Killing Floor 2	pending	双人合作、轻恐怖合作	2026-10-06	2026-12-21	
+232890	Stronghold Crusader 2	pending	双人合作	2026-11-16	2026-12-21	
+233450	Prison Architect	pending	欢乐游戏	2026-10-06	2026-12-21	
+234670	NARUTO SHIPPUDEN: Ultimate Ninja STORM 3 Full Burst HD	pending	双人对抗	2026-11-02	2026-12-21	
+236390	War Thunder	pending	热销游戏、热门新品	2026-10-12	2026-12-21	
+236430	DARK SOULS™ II	pending	双人合作	2026-10-06	2026-12-21	
+238320	Outlast	pending	热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-21	
+238370	Magicka 2	pending	双人合作、双人对抗、本地合作	2026-11-16	2026-12-21	
 238430	Contagion	pending	双人对抗	2026-11-02	2026-11-02	
-238460	BattleBlock Theater	included	人工核验、双人解谜、本地合作	2026-10-06	2026-12-14	
-239140	Dying Light	pending	在线合作、热销游戏、热门新品	2026-10-06	2026-12-14	
+238460	BattleBlock Theater	included	人工核验、双人解谜、本地合作	2026-10-06	2026-12-21	
+239140	Dying Light	pending	在线合作、热销游戏、热门新品	2026-10-06	2026-12-21	
 242760	The Forest	pending	热销游戏、热门新品	2026-11-02	2026-11-02	
-244450	Men of War: Assault Squad 2	pending	双人合作	2026-11-16	2026-12-14	
-247080	Crypt of the NecroDancer	pending	本地合作	2026-12-07	2026-12-14	
+244450	Men of War: Assault Squad 2	pending	双人合作	2026-11-16	2026-12-21	
+247080	Crypt of the NecroDancer	pending	本地合作	2026-12-07	2026-12-21	
 247970	Korea. IL-2 Series	pending	双人合作	2026-10-06	2026-12-07	
-248610	Door Kickers	pending	双人解谜	2026-11-30	2026-12-07	
-249130	LEGO® Marvel™ Super Heroes	pending	双人解谜、本地合作、欢乐游戏	2026-10-06	2026-12-14	
-250900	The Binding of Isaac: Rebirth	pending	双人合作、本地合作、轻恐怖合作	2026-10-06	2026-12-14	
-251570	7 Days to Die	pending	在线合作、热销游戏、热门新品	2026-10-06	2026-12-14	
-252490	Rust	pending	在线合作、热门新品	2026-10-06	2026-12-14	
+248610	Door Kickers	pending	双人解谜	2026-11-30	2026-12-21	
+249130	LEGO® Marvel™ Super Heroes	pending	双人解谜、本地合作、欢乐游戏	2026-10-06	2026-12-21	
+250900	The Binding of Isaac: Rebirth	pending	双人合作、本地合作、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-21	
+251570	7 Days to Die	pending	在线合作、热销游戏、热门新品	2026-10-06	2026-12-21	
+252490	Rust	pending	在线合作、热门新品	2026-10-06	2026-12-21	
 252610	Death Road to Canada	pending	本地合作	2026-10-19	2026-11-30	
 255710	Cities: Skylines	pending	热销游戏、热门新品	2026-11-30	2026-11-30	
 259810	Home Sheep Home: Farmageddon Party Edition	pending	本地合作	2026-10-26	2026-10-26	
-261550	Mount & Blade II: Bannerlord	pending	热销游戏、热门新品	2026-10-06	2026-12-14	
-264710	Subnautica	pending	热销游戏、热门新品	2026-10-06	2026-11-02	
+261550	Mount & Blade II: Bannerlord	pending	热销游戏、热门新品	2026-10-06	2026-12-21	
+264710	Subnautica	pending	热销游戏、热门新品	2026-10-06	2026-12-21	
 265550	Dead Rising 3 Apocalypse Edition	pending	轻恐怖合作	2026-10-26	2026-12-14	
-268910	Cuphead	included	双人合作、本地合作、欢乐游戏、热销游戏、热门新品	2026-10-06	2026-12-14	
+268910	Cuphead	included	双人合作、本地合作、欢乐游戏、热销游戏、热门新品	2026-10-06	2026-12-21	
 269210	Hero Siege	pending	本地合作	2026-10-06	2026-11-16	
 270880	American Truck Simulator	pending	热销游戏、热门新品	2026-10-06	2026-11-16	
-274190	Broforce	pending	本地合作、欢乐游戏	2026-10-06	2026-12-14	
+274190	Broforce	pending	本地合作、欢乐游戏	2026-10-06	2026-12-21	
 275850	No Man's Sky	pending	热销游戏、热门新品	2026-10-06	2026-11-09	
-278080	DYNASTY WARRIORS 8: Xtreme Legends Complete Edition	pending	本地合作	2026-10-06	2026-12-14	
-281990	Stellaris	pending	热销游戏、热门新品	2026-10-06	2026-12-07	
+278080	DYNASTY WARRIORS 8: Xtreme Legends Complete Edition	pending	本地合作	2026-10-06	2026-12-21	
+281990	Stellaris	pending	热销游戏、热门新品	2026-10-06	2026-12-21	
 282800	100% Orange Juice	pending	欢乐游戏	2026-10-06	2026-10-06	需核对双人房间是否必须由机器人补齐四席。
-284160	BeamNG.drive	pending	欢乐游戏	2026-10-06	2026-12-14	
+284160	BeamNG.drive	pending	欢乐游戏	2026-10-06	2026-12-21	
 285160	LEGO® The Hobbit™	pending	双人解谜	2026-10-19	2026-10-19	
-285900	Gang Beasts	pending	双人对抗、本地合作、欢乐游戏	2026-10-06	2026-12-14	
-286160	Tabletop Simulator	pending	在线合作、欢乐游戏	2026-10-06	2026-12-14	
-287290	Resident Evil Revelations 2	pending	双人合作、本地合作、轻恐怖合作	2026-10-06	2026-12-14	
-289070	Sid Meier’s Civilization® VI	pending	双人合作、在线合作、热销游戏、热门新品	2026-10-06	2026-12-14	
-291550	Brawlhalla	pending	双人对抗、本地合作	2026-10-06	2026-12-14	需补核私人一对一房间玩法，避免把公开排名模式当作两名朋友互相对战证据。
-292000	No More Room in Hell 2	pending	双人合作、在线合作、轻恐怖合作	2026-10-06	2026-12-14	
+285900	Gang Beasts	pending	双人对抗、本地合作、欢乐游戏	2026-10-06	2026-12-21	
+286160	Tabletop Simulator	pending	在线合作、欢乐游戏	2026-10-06	2026-12-21	
+287290	Resident Evil Revelations 2	pending	双人合作、本地合作、轻恐怖合作	2026-10-06	2026-12-21	
+289070	Sid Meier’s Civilization® VI	pending	双人合作、在线合作、热销游戏、热门新品	2026-10-06	2026-12-21	
+291550	Brawlhalla	pending	双人对抗、本地合作	2026-10-06	2026-12-21	需补核私人一对一房间玩法，避免把公开排名模式当作两名朋友互相对战证据。
+292000	No More Room in Hell 2	pending	双人合作、在线合作、轻恐怖合作	2026-10-06	2026-12-21	
 292030	The Witcher 3: Wild Hunt — Remastered	pending	热门新品	2026-10-06	2026-10-06	
-294100	RimWorld	pending	热销游戏、热门新品	2026-10-06	2026-12-07	
+294100	RimWorld	pending	热销游戏、热门新品	2026-10-06	2026-12-21	
 298630	The Escapists	pending	双人解谜	2026-10-12	2026-11-30	
-300380	Road Redemption	pending	双人对抗	2026-10-06	2026-12-14	
+300380	Road Redemption	pending	双人对抗	2026-10-06	2026-12-21	
 304240	Resident Evil	pending	双人解谜、轻恐怖合作	2026-10-06	2026-10-19	
-305620	The Long Dark	pending	热销游戏、轻恐怖合作	2026-10-06	2026-12-14	
+305620	The Long Dark	pending	热销游戏、轻恐怖合作	2026-10-06	2026-12-21	
 306130	The Elder Scrolls® Online	pending	热销游戏	2026-11-16	2026-11-16	
-311560	Assassin’s Creed® Rogue	pending	双人解谜	2026-10-06	2026-12-14	
+311560	Assassin’s Creed® Rogue	pending	双人解谜	2026-10-06	2026-12-21	
 311690	Enter the Gungeon	pending	本地合作	2026-10-06	2026-12-14	
-311730	DEAD OR ALIVE 5 Last Round: Core Fighters	pending	双人对抗	2026-10-06	2026-12-14	
+311730	DEAD OR ALIVE 5 Last Round: Core Fighters	pending	双人对抗	2026-10-06	2026-12-21	
 312530	Duck Game	included	人工核验	2026-10-06	2026-10-06	
 312670	Strange Brigade	pending	双人解谜	2026-11-30	2026-11-30	
 313120	Stranded Deep	pending	热销游戏	2026-10-19	2026-10-19	
-313690	LEGO® Batman™ 3: Beyond Gotham	pending	双人解谜、本地合作	2026-10-06	2026-12-14	
-319910	Trine 3: The Artifacts of Power	pending	双人解谜、本地合作	2026-10-19	2026-12-14	
-320430	Ascension: Deckbuilding Game	pending	双人对抗	2026-10-06	2026-12-14	
-322330	Don't Starve Together	included	双人合作、在线合作、欢乐游戏、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-14	
+313690	LEGO® Batman™ 3: Beyond Gotham	pending	双人解谜、本地合作	2026-10-06	2026-12-21	
+319910	Trine 3: The Artifacts of Power	pending	双人解谜、本地合作	2026-10-19	2026-12-21	
+320430	Ascension: Deckbuilding Game	pending	双人对抗	2026-10-06	2026-12-21	
+322330	Don't Starve Together	included	双人合作、在线合作、欢乐游戏、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-21	
 323190	Frostpunk	pending	热销游戏	2026-11-09	2026-11-09	
 327030	Worms W.M.D	pending	本地合作	2026-12-14	2026-12-14	
 330020	Children of Morta	pending	本地合作	2026-11-09	2026-11-09	
-332570	Amazing Frog?	pending	双人对抗、本地合作	2026-10-06	2026-12-14	
-335300	DARK SOULS™ II: Scholar of the First Sin	pending	双人合作	2026-10-06	2026-12-14	
-337320	Paint the Town Red	pending	欢乐游戏	2026-10-06	2026-11-23	
-341800	Keep Talking and Nobody Explodes	included	人工核验、双人解谜、本地合作	2026-10-06	2026-12-14	
-346110	ARK: Survival Evolved	pending	热销游戏、热门新品	2026-10-12	2026-11-09	
-349040	NARUTO SHIPPUDEN: Ultimate Ninja STORM 4	pending	在线合作、本地合作、热销游戏	2026-10-06	2026-12-14	
-352400	LEGO® Jurassic World	pending	双人解谜	2026-10-06	2026-12-14	
-359550	Tom Clancy's Rainbow Six Siege	pending	在线合作、热销游戏、热门新品	2026-10-06	2026-12-14	
-359840	Shift Happens	pending	双人解谜、本地合作	2026-10-19	2026-12-14	
-361420	ASTRONEER	included	人工核验、热销游戏、热门新品	2026-10-06	2026-12-14	
-367520	Hollow Knight	pending	热销游戏、热门新品	2026-12-14	2026-12-14	
-368500	Assassin's Creed® Syndicate	pending	欢乐游戏	2026-10-06	2026-12-14	
+332570	Amazing Frog?	pending	双人对抗、本地合作	2026-10-06	2026-12-21	
+335300	DARK SOULS™ II: Scholar of the First Sin	pending	双人合作	2026-10-06	2026-12-21	
+337320	Paint the Town Red	pending	欢乐游戏	2026-10-06	2026-12-21	
+341800	Keep Talking and Nobody Explodes	included	人工核验、双人解谜、本地合作	2026-10-06	2026-12-21	
+346110	ARK: Survival Evolved	pending	热销游戏、热门新品	2026-10-12	2026-12-21	
+349040	NARUTO SHIPPUDEN: Ultimate Ninja STORM 4	pending	在线合作、本地合作、热销游戏	2026-10-06	2026-12-21	
+352400	LEGO® Jurassic World	pending	双人解谜	2026-10-06	2026-12-21	
+359550	Tom Clancy's Rainbow Six Siege	pending	在线合作、热销游戏、热门新品	2026-10-06	2026-12-21	
+359840	Shift Happens	pending	双人解谜、本地合作	2026-10-19	2026-12-21	
+361420	ASTRONEER	included	人工核验、热销游戏、热门新品	2026-10-06	2026-12-21	
+367520	Hollow Knight	pending	热销游戏、热门新品	2026-12-14	2026-12-21	
+368500	Assassin's Creed® Syndicate	pending	欢乐游戏	2026-10-06	2026-12-21	
 371970	Barony	pending	本地合作	2026-10-12	2026-11-16	
-373420	Divinity: Original Sin - Enhanced Edition	pending	本地合作	2026-10-06	2026-12-14	
+373420	Divinity: Original Sin - Enhanced Edition	pending	本地合作	2026-10-06	2026-12-21	
 374320	DARK SOULS™ III	pending	热销游戏、热门新品	2026-10-06	2026-12-07	
 375480	Chronicon	pending	本地合作	2026-10-06	2026-11-23	
-376210	The Isle	pending	轻恐怖合作	2026-10-06	2026-12-14	
+376210	The Isle	pending	轻恐怖合作	2026-10-06	2026-12-21	
 379720	DOOM	pending	轻恐怖合作	2026-10-06	2026-11-30	
-381210	Dead by Daylight	pending	在线合作、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-14	
-386940	Ultimate Chicken Horse	included	双人对抗、在线合作、本地合作、欢乐游戏	2026-10-06	2026-12-14	
-387990	Scrap Mechanic	pending	欢乐游戏	2026-10-06	2026-11-16	
-388860	Judas	pending	热门愿望单	2026-12-14	2026-12-14	
-391220	Rise of the Tomb Raider™	pending	热销游戏、热门新品	2026-10-26	2026-11-02	
+381210	Dead by Daylight	pending	在线合作、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-21	
+386940	Ultimate Chicken Horse	included	双人对抗、在线合作、本地合作、欢乐游戏	2026-10-06	2026-12-21	
+387990	Scrap Mechanic	pending	欢乐游戏	2026-10-06	2026-12-21	
+388860	Judas	pending	热门愿望单	2026-12-14	2026-12-21	
+391220	Rise of the Tomb Raider™	pending	热销游戏、热门新品	2026-10-26	2026-12-21	
 393380	Squad	pending	在线合作	2026-10-06	2026-12-07	
-394510	HELLDIVERS™ Dive Harder Edition	pending	本地合作、欢乐游戏	2026-10-06	2026-12-14	
-396900	GRIP: Combat Racing	pending	双人对抗	2026-12-07	2026-12-14	
-397540	Borderlands 3	pending	双人合作、在线合作、热销游戏、热门新品	2026-11-09	2026-11-23	
+394510	HELLDIVERS™ Dive Harder Edition	pending	本地合作、欢乐游戏	2026-10-06	2026-12-21	
+396900	GRIP: Combat Racing	pending	双人对抗	2026-12-07	2026-12-21	
+397540	Borderlands 3	pending	双人合作、在线合作、热销游戏、热门新品	2026-11-09	2026-12-21	
 400630	Wuppo: Definitive Edition	pending	双人解谜	2026-11-02	2026-11-23	
-400750	Call to Arms - Gates of Hell: Ostfront	pending	在线合作、热销游戏	2026-10-06	2026-11-23	
-405310	LEGO® MARVEL's Avengers	pending	双人解谜、本地合作、欢乐游戏	2026-10-06	2026-12-14	
+400750	Call to Arms - Gates of Hell: Ostfront	pending	在线合作、热销游戏	2026-10-06	2026-12-21	
+405310	LEGO® MARVEL's Avengers	pending	双人解谜、本地合作、欢乐游戏	2026-10-06	2026-12-21	
 410900	Forts	pending	欢乐游戏	2026-10-06	2026-11-16	
 412020	Metro Exodus	pending	热销游戏	2026-11-23	2026-11-23	
-413150	Stardew Valley	included	热销游戏、热门新品	2026-10-06	2026-12-14	
-414700	Outlast 2	pending	双人合作、热销游戏、轻恐怖合作	2026-10-06	2026-12-14	
+413150	Stardew Valley	included	热销游戏、热门新品	2026-10-06	2026-12-21	
+414700	Outlast 2	pending	双人合作、热销游戏、轻恐怖合作	2026-10-06	2026-12-21	
 418370	Resident Evil 7 Biohazard	pending	热销游戏、热门新品	2026-10-26	2026-12-07	
-418530	Spelunky 2	pending	双人合作	2026-11-16	2026-12-14	
+418530	Spelunky 2	pending	双人合作	2026-11-16	2026-12-21	
 427520	Factorio	included	人工核验、双人合作	2026-10-06	2026-11-02	
-427730	Who's Your Daddy?!	pending	欢乐游戏	2026-10-06	2026-11-23	
+427730	Who's Your Daddy?!	pending	欢乐游戏	2026-10-06	2026-12-21	
 429050	Feed and Grow: Fish	pending	欢乐游戏	2026-10-12	2026-10-12	
-431240	Golf With Your Friends	included	双人对抗	2026-10-06	2026-12-14	
-434650	Lost Castle / 失落城堡	pending	双人对抗	2026-10-06	2026-12-14	
-435150	Divinity: Original Sin 2 - Definitive Edition	pending	本地合作、热销游戏	2026-10-06	2026-12-14	
-437920	Tricky Towers	pending	双人对抗	2026-10-06	2026-12-14	
-438100	VRChat	pending	欢乐游戏	2026-10-06	2026-12-14	
+431240	Golf With Your Friends	included	双人对抗	2026-10-06	2026-12-21	
+433340	Slime Rancher	pending	热销游戏	2026-12-21	2026-12-21	
+434650	Lost Castle / 失落城堡	pending	双人对抗	2026-10-06	2026-12-21	
+435150	Divinity: Original Sin 2 - Definitive Edition	pending	本地合作、热销游戏	2026-10-06	2026-12-21	
+437920	Tricky Towers	pending	双人对抗	2026-10-06	2026-12-21	
+438100	VRChat	pending	欢乐游戏	2026-10-06	2026-12-21	
 438490	GOD EATER 2 Rage Burst	pending	双人合作	2026-12-14	2026-12-14	
 438640	LEGO® STAR WARS™: The Force Awakens	pending	双人解谜	2026-10-19	2026-12-14	
 444200	World of Tanks Blitz	pending	在线合作	2026-10-12	2026-12-14	
-447040	Watch_Dogs® 2	pending	双人合作、欢乐游戏、热销游戏、热门新品	2026-10-06	2026-12-14	
-448510	Overcooked	pending	双人对抗、本地合作、欢乐游戏、热销游戏、热门新品	2026-10-06	2026-12-14	
-454650	DRAGON BALL XENOVERSE 2	pending	双人合作	2026-10-06	2026-12-14	
+447040	Watch_Dogs® 2	pending	双人合作、欢乐游戏、热销游戏、热门新品	2026-10-06	2026-12-21	
+448510	Overcooked	pending	双人对抗、本地合作、欢乐游戏、热销游戏、热门新品	2026-10-06	2026-12-21	
+454650	DRAGON BALL XENOVERSE 2	pending	双人合作	2026-10-06	2026-12-21	
 457140	Oxygen Not Included	pending	热销游戏、热门新品	2026-10-12	2026-11-23	
 460920	Steep™	pending	热销游戏	2026-10-06	2026-10-06	
 460930	Tom Clancy's Ghost Recon® Wildlands	pending	在线合作	2026-10-06	2026-11-16	
-469600	Legion TD 2 - Multiplayer Tower Defense	pending	双人合作	2026-11-16	2026-12-14	
+469600	Legion TD 2 - Multiplayer Tower Defense	pending	双人合作	2026-11-16	2026-12-21	
 469820	Genital Jousting	pending	本地合作、欢乐游戏	2026-10-06	2026-10-12	
 470220	UNO	pending	双人对抗	2026-10-06	2026-12-07	
 471550	Nine Parchments	pending	本地合作	2026-11-30	2026-12-07	
-476600	Call of Duty®: WWII	pending	轻恐怖合作	2026-10-06	2026-12-14	
-477160	Human Fall Flat	included	双人解谜、本地合作、欢乐游戏、热销游戏、热门新品	2026-10-06	2026-12-14	
+476600	Call of Duty®: WWII	pending	轻恐怖合作	2026-10-06	2026-12-21	
+477160	Human Fall Flat	included	双人解谜、本地合作、欢乐游戏、热销游戏、热门新品	2026-10-06	2026-12-21	
 489830	The Elder Scrolls V: Skyrim Special Edition	pending	热销游戏、热门新品	2026-10-06	2026-11-16	
-492720	Tropico 6	pending	欢乐游戏	2026-10-26	2026-12-14	
-493520	GTFO	included	轻恐怖合作	2026-10-06	2026-12-14	
-495420	State of Decay 2: Juggernaut Edition	pending	双人合作、轻恐怖合作	2026-10-06	2026-12-14	
+492720	Tropico 6	pending	欢乐游戏	2026-10-26	2026-12-21	
+493340	Planet Coaster	pending	欢乐游戏	2026-12-21	2026-12-21	
+493520	GTFO	included	轻恐怖合作	2026-10-06	2026-12-21	
+495420	State of Decay 2: Juggernaut Edition	pending	双人合作、轻恐怖合作	2026-10-06	2026-12-21	
 499170	Order of the Sinking Star	pending	热销游戏、热门新品	2026-10-12	2026-11-30	
-512900	Streets of Rogue	pending	本地合作、欢乐游戏	2026-10-06	2026-11-23	
-513710	SCUM	pending	在线合作	2026-10-06	2026-12-14	
-518790	theHunter: Call of the Wild™	pending	在线合作、热销游戏、热门新品	2026-10-06	2026-12-14	
+512900	Streets of Rogue	pending	本地合作、欢乐游戏	2026-10-06	2026-12-21	
+513710	SCUM	pending	在线合作	2026-10-06	2026-12-21	
+518790	theHunter: Call of the Wild™	pending	在线合作、热销游戏、热门新品	2026-10-06	2026-12-21	
 520440	GUILTY GEAR Xrd REV 2	pending	双人对抗	2026-10-12	2026-12-14	
 526870	Satisfactory	included	人工核验	2026-10-06	2026-10-06	
-527230	For The King	pending	本地合作	2026-10-06	2026-12-14	
+527230	For The King	pending	本地合作	2026-10-06	2026-12-21	
 529340	Victoria 3	pending	热销游戏、热门新品	2026-10-26	2026-12-07	
-534380	Dying Light 2 Stay Human: Reloaded Edition	pending	双人合作、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-14	
-535930	Two Point Hospital	pending	欢乐游戏	2026-10-06	2026-12-07	
+534380	Dying Light 2 Stay Human: Reloaded Edition	pending	双人合作、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-21	
+535930	Two Point Hospital	pending	欢乐游戏、热销游戏	2026-10-06	2026-12-21	
 543460	Dead Rising 4	pending	轻恐怖合作	2026-12-14	2026-12-14	
 544810	KARDS - The WW2 Card Game	pending	热销游戏、热门新品	2026-10-26	2026-12-14	
-548430	Deep Rock Galactic	included	人工核验、轻恐怖合作	2026-10-06	2026-12-14	
+548430	Deep Rock Galactic	included	人工核验、轻恐怖合作	2026-10-06	2026-12-21	
 551730	Toukiden 2	pending	双人合作	2026-12-14	2026-12-14	
-552500	Warhammer: Vermintide 2	pending	双人合作	2026-10-06	2026-12-14	
-552990	World of Warships	pending	在线合作、热销游戏、热门新品	2026-10-06	2026-12-14	
+552500	Warhammer: Vermintide 2	pending	双人合作	2026-10-06	2026-12-21	
+552990	World of Warships	pending	在线合作、热销游戏、热门新品	2026-10-06	2026-12-21	
 553640	ICEY	pending	热销游戏	2026-10-06	2026-10-06	
-553850	HELLDIVERS™ 2	included	双人合作、在线合作、热销游戏、热门新品	2026-10-06	2026-12-14	
+553850	HELLDIVERS™ 2	included	双人合作、在线合作、热销游戏、热门新品	2026-10-06	2026-12-21	
 568220	Lobotomy Corporation | Monster Management Simulation	pending	热销游戏	2026-10-06	2026-11-02	
 572430	Party Hard 2	pending	双人合作	2026-11-16	2026-11-16	
-572890	Pikuniku	pending	双人解谜、本地合作、欢乐游戏	2026-10-06	2026-12-14	
+572890	Pikuniku	pending	双人解谜、本地合作、欢乐游戏	2026-10-06	2026-12-21	
 573100	Battlefleet Gothic: Armada 2	pending	双人合作	2026-11-30	2026-11-30	
-578080	PUBG: BATTLEGROUNDS	pending	双人合作、在线合作、热销游戏、热门新品	2026-10-06	2026-12-14	
+578080	PUBG: BATTLEGROUNDS	pending	双人合作、在线合作、热销游戏、热门新品	2026-10-06	2026-12-21	
 582010	Monster Hunter: World	included	人工核验、双人合作、热销游戏、热门新品	2026-10-06	2026-12-14	
 582160	Assassin's Creed® Origins	pending	热销游戏、热门新品	2026-11-09	2026-12-14	
 582500	We Were Here	included	人工核验	2026-10-06	2026-10-06	
 588650	Dead Cells	pending	热销游戏、热门新品	2026-10-26	2026-12-14	
-594570	Total War: WARHAMMER II	pending	双人合作	2026-10-06	2026-12-14	
-594650	Hunt: Showdown 1896	pending	在线合作、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-14	
-597170	Clone Drone in the Danger Zone	pending	欢乐游戏	2026-10-06	2026-12-07	
+594570	Total War: WARHAMMER II	pending	双人合作	2026-10-06	2026-12-21	
+594650	Hunt: Showdown 1896	pending	在线合作、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-21	
+597170	Clone Drone in the Danger Zone	pending	欢乐游戏	2026-10-06	2026-12-21	
 598810	Carcassonne - Tiles & Tactics	pending	双人对抗	2026-11-02	2026-11-09	
-602960	Barotrauma	pending	热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-14	
-617290	Remnant: From the Ashes	included	轻恐怖合作	2026-10-06	2026-12-14	
-618140	Barro	pending	双人对抗	2026-10-06	2026-12-14	
-627270	Injustice™ 2	pending	双人对抗、本地合作	2026-10-06	2026-12-14	
-632360	Risk of Rain 2	included	双人合作、在线合作、热销游戏、热门新品	2026-10-06	2026-12-14	
+602960	Barotrauma	pending	热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-21	
+617290	Remnant: From the Ashes	included	轻恐怖合作	2026-10-06	2026-12-21	
+618140	Barro	pending	双人对抗	2026-10-06	2026-12-21	
+627270	Injustice™ 2	pending	双人对抗、本地合作	2026-10-06	2026-12-21	
+632360	Risk of Rain 2	included	双人合作、在线合作、热销游戏、热门新品	2026-10-06	2026-12-21	
 640590	The LEGO® NINJAGO® Movie Video Game	pending	本地合作、欢乐游戏	2026-11-30	2026-12-07	
-641990	The Escapists 2	pending	双人合作、双人解谜、在线合作、本地合作、欢乐游戏、热销游戏、热门新品	2026-10-06	2026-12-14	
-646910	The Crew™ 2	pending	双人合作	2026-10-12	2026-12-14	
-647830	LEGO® Marvel Super Heroes 2	pending	双人合作、双人解谜、本地合作、欢乐游戏	2026-10-06	2026-12-14	
-648800	Raft	included	在线合作、热销游戏、热门新品、生存合作	2026-10-06	2026-12-14	
+641990	The Escapists 2	pending	双人合作、双人解谜、在线合作、本地合作、欢乐游戏、热销游戏、热门新品	2026-10-06	2026-12-21	
+646910	The Crew™ 2	pending	双人合作	2026-10-12	2026-12-21	
+647830	LEGO® Marvel Super Heroes 2	pending	双人合作、双人解谜、本地合作、欢乐游戏	2026-10-06	2026-12-21	
+648800	Raft	included	在线合作、热销游戏、热门新品、生存合作	2026-10-06	2026-12-21	
 668580	Atomic Heart	pending	热销游戏、热门新品	2026-10-19	2026-10-19	
-673750	Super Bunny Man	included	双人合作、双人对抗、在线合作、本地合作、欢乐游戏、热销游戏	2026-10-06	2026-12-14	
-674940	Stick Fight: The Game	included	人工核验、双人对抗、本地合作、欢乐游戏	2026-10-06	2026-12-14	
+673750	Super Bunny Man	included	双人合作、双人对抗、在线合作、本地合作、欢乐游戏、热销游戏	2026-10-06	2026-12-21	
+674940	Stick Fight: The Game	included	人工核验、双人对抗、本地合作、欢乐游戏	2026-10-06	2026-12-21	
 677160	We Were Here Too	included	人工核验、双人解谜	2026-10-06	2026-12-14	
-678950	DRAGON BALL FighterZ	pending	双人对抗	2026-10-06	2026-12-14	
+678950	DRAGON BALL FighterZ	pending	双人对抗	2026-10-06	2026-12-21	
 684410	Bridge Constructor Portal	pending	双人解谜	2026-11-02	2026-11-02	
 686060	Mewgenics	pending	热销游戏、热门新品	2026-12-07	2026-12-07	
-686200	Door Kickers: Action Squad	pending	本地合作	2026-11-30	2026-12-14	
-690640	Trine 4: The Nightmare Prince	included	双人解谜、本地合作	2026-10-06	2026-12-14	
+686200	Door Kickers: Action Squad	pending	本地合作	2026-11-30	2026-12-21	
+688020	Kitchen Simulator 2	pending	双人合作	2026-12-21	2026-12-21	
+690640	Trine 4: The Nightmare Prince	included	双人解谜、本地合作	2026-10-06	2026-12-21	
 692890	Roboquest	included	人工核验	2026-10-06	2026-10-06	
-694280	Zombie Army 4: Dead War	pending	轻恐怖合作	2026-10-06	2026-11-30	
-699130	World War Z	pending	在线合作、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-14	
+694280	Zombie Army 4: Dead War	pending	轻恐怖合作	2026-10-06	2026-12-21	
+699130	World War Z	pending	在线合作、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-21	
 700330	SCP: Secret Laboratory	pending	轻恐怖合作	2026-11-16	2026-11-16	
-701160	Kingdom Two Crowns	pending	双人合作、在线合作、热销游戏、热门新品	2026-10-06	2026-12-14	
-710920	Darksiders Genesis	pending	双人解谜、本地合作	2026-10-06	2026-12-14	
-728880	Overcooked! 2	included	人工核验、双人合作、在线合作、本地合作、欢乐游戏、热销游戏、热门新品	2026-10-06	2026-12-14	
+701160	Kingdom Two Crowns	pending	双人合作、在线合作、热销游戏、热门新品	2026-10-06	2026-12-21	
+710920	Darksiders Genesis	pending	双人解谜、本地合作	2026-10-06	2026-12-21	
+728880	Overcooked! 2	included	人工核验、双人合作、在线合作、本地合作、欢乐游戏、热销游戏、热门新品	2026-10-06	2026-12-21	
 736190	Chinese Parents	pending	热销游戏	2026-12-14	2026-12-14	
-739630	Phasmophobia	included	在线合作、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-14	
-750920	Shadow of the Tomb Raider: Definitive Edition	pending	热销游戏、热门新品	2026-10-26	2026-11-02	
+739630	Phasmophobia	included	在线合作、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-21	
+750920	Shadow of the Tomb Raider: Definitive Edition	pending	热销游戏、热门新品	2026-10-26	2026-12-21	
 753640	Outer Wilds	pending	热销游戏、热门新品	2026-10-12	2026-11-23	
-760640	Tennis Elbow 4	pending	双人对抗	2026-10-06	2026-12-14	
-774181	Rhythm Doctor	pending	本地合作	2026-10-06	2026-12-14	
+760640	Tennis Elbow 4	pending	双人对抗	2026-10-06	2026-12-21	
+774181	Rhythm Doctor	pending	本地合作	2026-10-06	2026-12-21	
 774791	Surgeon Simulator 2	pending	双人解谜	2026-10-06	2026-11-09	
 779340	Total War: THREE KINGDOMS	pending	热销游戏	2026-10-12	2026-10-12	
 787480	Phoenix Wright: Ace Attorney Trilogy	pending	热销游戏	2026-12-07	2026-12-14	
-790740	Tick Tock: A Tale for Two	included	人工核验、双人合作、双人解谜、轻恐怖合作	2026-10-06	2026-12-14	
+790740	Tick Tock: A Tale for Two	included	人工核验、双人合作、双人解谜、轻恐怖合作	2026-10-06	2026-12-21	
 794260	Outward Definitive Edition	pending	本地合作	2026-10-12	2026-10-26	
-794800	Clue/Cluedo: Classic Edition	pending	双人对抗	2026-10-06	2026-12-14	
+794800	Clue/Cluedo: Classic Edition	pending	双人对抗	2026-10-06	2026-12-21	
 795510	Koihime Enbu RyoRaiRai	pending	双人对抗	2026-11-02	2026-11-02	
 800270	Terraforming Mars	pending	双人对抗	2026-11-09	2026-12-14	
 805550	Assetto Corsa Competizione	pending	在线合作	2026-11-30	2026-11-30	
-809880	Degrees of Separation	pending	双人解谜、本地合作	2026-10-06	2026-12-07	
+809880	Degrees of Separation	pending	双人解谜、本地合作	2026-10-06	2026-12-21	
 812140	Assassin's Creed® Odyssey	pending	热销游戏、热门新品	2026-11-09	2026-12-14	
-813780	Age of Empires II: Definitive Edition	pending	双人合作	2026-10-06	2026-12-14	
-814380	Sekiro™: Shadows Die Twice - GOTY Edition	pending	热销游戏、热门新品	2026-10-06	2026-10-12	
-815370	Green Hell	pending	在线合作、热销游戏、热门新品	2026-10-06	2026-12-14	
+813780	Age of Empires II: Definitive Edition	pending	双人合作	2026-10-06	2026-12-21	
+814380	Sekiro™: Shadows Die Twice - GOTY Edition	pending	热销游戏、热门新品	2026-10-06	2026-12-21	
+815370	Green Hell	pending	在线合作、热销游戏、热门新品	2026-10-06	2026-12-21	
 829110	LEGO® DC Super-Villains	pending	本地合作	2026-10-19	2026-10-19	
 831560	WARRIORS OROCHI 4	pending	本地合作	2026-10-06	2026-11-16	
-837470	Untitled Goose Game	included	双人解谜、本地合作、欢乐游戏	2026-10-06	2026-12-14	
+837470	Untitled Goose Game	included	双人解谜、本地合作、欢乐游戏	2026-10-06	2026-12-21	
 843380	Super Animal Royale	pending	欢乐游戏	2026-10-19	2026-10-19	
-850190	Goat Simulator 3	pending	在线合作、本地合作、欢乐游戏、热销游戏	2026-10-06	2026-12-14	
-850320	PHOGS!	included	双人解谜、本地合作	2026-10-06	2026-12-14	
-859570	Secret Neighbor: Hello Neighbor Multiplayer	pending	双人解谜、轻恐怖合作	2026-10-06	2026-12-14	
-860510	Little Nightmares II	pending	双人合作、双人解谜、轻恐怖合作	2026-10-06	2026-12-14	
-865360	We Were Here Together	included	人工核验、双人解谜、轻恐怖合作	2026-10-06	2026-12-14	
-872670	SCP: 5K	pending	轻恐怖合作	2026-10-06	2026-12-14	
-880940	Pummel Party	included	在线合作、本地合作、欢乐游戏、热销游戏、热门新品	2026-10-06	2026-12-14	
-881020	Granblue Fantasy: Relink	pending	在线合作、热销游戏、热门新品	2026-10-12	2026-12-14	
+850190	Goat Simulator 3	pending	在线合作、本地合作、欢乐游戏、热销游戏	2026-10-06	2026-12-21	
+850320	PHOGS!	included	双人解谜、本地合作	2026-10-06	2026-12-21	
+859570	Secret Neighbor: Hello Neighbor Multiplayer	pending	双人解谜、轻恐怖合作	2026-10-06	2026-12-21	
+860510	Little Nightmares II	pending	双人合作、双人解谜、轻恐怖合作	2026-10-06	2026-12-21	
+865360	We Were Here Together	included	人工核验、双人解谜、轻恐怖合作	2026-10-06	2026-12-21	
+872670	SCP: 5K	pending	轻恐怖合作	2026-10-06	2026-12-21	
+880940	Pummel Party	included	在线合作、本地合作、欢乐游戏、热销游戏、热门新品	2026-10-06	2026-12-21	
+881020	Granblue Fantasy: Relink	pending	在线合作、热销游戏、热门新品	2026-10-12	2026-12-21	
 883710	Resident Evil 2	pending	热销游戏、热门新品	2026-10-26	2026-12-14	
-892970	Valheim	included	人工核验、在线合作、热门新品	2026-10-06	2026-12-07	
+892970	Valheim	included	人工核验、在线合作、热门新品	2026-10-06	2026-12-21	
 899770	Last Epoch	pending	热销游戏	2026-10-12	2026-10-12	
 905340	Heave Ho	included	人工核验	2026-10-06	2026-10-06	
-909080	Cube Escape: Paradox	pending	双人解谜、轻恐怖合作	2026-10-06	2026-12-14	
+909080	Cube Escape: Paradox	pending	双人解谜、轻恐怖合作	2026-10-06	2026-12-21	
 914710	Cat Quest II	pending	双人合作	2026-10-26	2026-12-07	
-919640	Steel Division 2	pending	双人合作	2026-10-06	2026-11-30	
-920210	LEGO® Star Wars™: The Skywalker Saga	pending	双人解谜、本地合作、欢乐游戏	2026-10-06	2026-12-14	
-924970	Back 4 Blood	pending	轻恐怖合作	2026-10-06	2026-12-14	
-934700	Dead Island 2	pending	双人合作、轻恐怖合作	2026-10-06	2026-12-14	
+919640	Steel Division 2	pending	双人合作	2026-10-06	2026-12-21	
+920210	LEGO® Star Wars™: The Skywalker Saga	pending	双人解谜、本地合作、欢乐游戏	2026-10-06	2026-12-21	
+924970	Back 4 Blood	pending	轻恐怖合作	2026-10-06	2026-12-21	
+934700	Dead Island 2	pending	双人合作、轻恐怖合作	2026-10-06	2026-12-21	
 944080	Pode	included	双人解谜	2026-10-06	2026-11-16	
-945360	Among Us	excluded	初始候选、双人对抗、欢乐游戏	2026-10-06	2026-12-14	标准主要玩法至少四名玩家，两名朋友不能独立完成；依据 https://store.steampowered.com/app/945360/
-949230	Cities: Skylines II	pending	热销游戏、热门新品	2026-10-06	2026-12-14	
-952060	Resident Evil 3	pending	轻恐怖合作	2026-10-06	2026-12-14	
+945360	Among Us	excluded	初始候选、双人对抗、欢乐游戏	2026-10-06	2026-12-21	标准主要玩法至少四名玩家，两名朋友不能独立完成；依据 https://store.steampowered.com/app/945360/
+949230	Cities: Skylines II	pending	热销游戏、热门新品	2026-10-06	2026-12-21	
+952060	Resident Evil 3	pending	轻恐怖合作	2026-10-06	2026-12-21	
 957960	Inkulinati	pending	双人对抗	2026-10-26	2026-10-26	
 958260	DEAD OR ALIVE Xtreme Venus Vacation	pending	热销游戏	2026-10-19	2026-10-26	
-960090	Bloons TD 6	pending	欢乐游戏	2026-10-06	2026-12-14	
-960990	Beyond: Two Souls	pending	双人合作、轻恐怖合作	2026-10-06	2026-12-14	
-962130	Grounded	included	在线合作、欢乐游戏、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-14	
-965680	Boomerang Fu	pending	双人对抗、本地合作	2026-10-06	2026-12-14	
-967050	Pacify	pending	轻恐怖合作	2026-10-06	2026-12-14	
-972660	Spiritfarer®: Farewell Edition	included	本地合作	2026-10-06	2026-12-14	
-976310	Mortal Kombat 11	pending	热销游戏、轻恐怖合作	2026-10-06	2026-12-14	
-976730	Halo: The Master Chief Collection	pending	在线合作、轻恐怖合作	2026-10-06	2026-12-14	
+960090	Bloons TD 6	pending	欢乐游戏	2026-10-06	2026-12-21	
+960170	DJMAX RESPECT V	pending	热销游戏	2026-12-21	2026-12-21	
+960990	Beyond: Two Souls	pending	双人合作、轻恐怖合作	2026-10-06	2026-12-21	
+962130	Grounded	included	在线合作、欢乐游戏、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-21	
+965680	Boomerang Fu	pending	双人对抗、本地合作	2026-10-06	2026-12-21	
+967050	Pacify	pending	轻恐怖合作	2026-10-06	2026-12-21	
+972660	Spiritfarer®: Farewell Edition	included	本地合作	2026-10-06	2026-12-21	
+976310	Mortal Kombat 11	pending	热销游戏、轻恐怖合作	2026-10-06	2026-12-21	
+976730	Halo: The Master Chief Collection	pending	在线合作、轻恐怖合作	2026-10-06	2026-12-21	
 979690	The Ascent	pending	本地合作	2026-10-06	2026-11-23	
 985890	Streets of Rage 4	included	人工核验、本地合作	2026-10-06	2026-11-16	
-990080	Hogwarts Legacy	pending	热销游戏、热门新品	2026-10-06	2026-12-07	
+990080	Hogwarts Legacy	pending	热销游戏、热门新品	2026-10-06	2026-12-21	
 991780	Notes of Soul	pending	轻恐怖合作	2026-10-06	2026-11-16	
 992300	嗜血印 Bloody Spell	pending	热销游戏	2026-11-09	2026-11-09	
-996770	Moving Out	included	双人解谜、本地合作、欢乐游戏	2026-10-06	2026-11-30	
-1000360	Hellish Quart	pending	双人对抗	2026-10-06	2026-12-14	
+996770	Moving Out	included	双人解谜、本地合作、欢乐游戏	2026-10-06	2026-12-21	
+1000360	Hellish Quart	pending	双人对抗	2026-10-06	2026-12-21	
 1003480	Fireboy & Watergirl: Elements	pending	双人解谜	2026-10-06	2026-11-09	
-1003590	Tetris® Effect: Connected	pending	双人对抗、本地合作	2026-10-06	2026-12-14	
+1003590	Tetris® Effect: Connected	pending	双人对抗、本地合作	2026-10-06	2026-12-21	
 1004490	Tools Up!	included	人工核验	2026-10-06	2026-10-06	
 1016920	Unrailed!	included	本地合作、欢乐游戏	2026-10-06	2026-12-07	
 1018830	Element TD 2 - Tower Defense	pending	双人合作	2026-11-16	2026-11-16	
-1020790	NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS	pending	本地合作	2026-10-06	2026-12-14	
-1021770	Wanba Warriors	pending	双人对抗	2026-10-06	2026-12-14	
+1020790	NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS	pending	本地合作	2026-10-06	2026-12-21	
+1021770	Wanba Warriors	pending	双人对抗	2026-10-06	2026-12-21	
 1029690	Sniper Elite 5	pending	在线合作、热销游戏	2026-11-16	2026-11-16	
-1030300	Hollow Knight: Silksong	pending	热销游戏、热门新品	2026-12-14	2026-12-14	
-1038250	DIRT 5	pending	双人对抗	2026-10-06	2026-12-14	
-1041320	Lords Mobile: Kingdom Wars	pending	欢乐游戏	2026-10-06	2026-12-14	
+1030300	Hollow Knight: Silksong	pending	热销游戏、热门新品	2026-12-14	2026-12-21	
+1038250	DIRT 5	pending	双人对抗	2026-10-06	2026-12-21	
+1041320	Lords Mobile: Kingdom Wars	pending	欢乐游戏	2026-10-06	2026-12-21	
 1049590	Eternal Return	pending	热门新品	2026-11-16	2026-11-16	
-1054490	Wingspan	pending	双人对抗、本地合作	2026-10-06	2026-12-14	
+1054490	Wingspan	pending	双人对抗、本地合作	2026-10-06	2026-12-21	
 1057090	Ori and the Will of the Wisps	pending	热销游戏、热门新品	2026-10-06	2026-11-23	
-1071870	Biped	included	双人解谜、本地合作、欢乐游戏	2026-10-06	2026-12-14	
-1072420	DRAGON QUEST BUILDERS™ 2	pending	双人合作	2026-10-06	2026-12-14	
+1071870	Biped	included	双人解谜、本地合作、欢乐游戏	2026-10-06	2026-12-21	
+1072420	DRAGON QUEST BUILDERS™ 2	pending	双人合作	2026-10-06	2026-12-21	
 1082180	TT Isle of Man: Ride on the Edge 2	pending	双人合作	2026-11-23	2026-12-14	
-1085510	Garfield Kart - Furious Racing	pending	双人对抗	2026-10-06	2026-12-07	
-1085660	Destiny 2	pending	双人合作	2026-10-06	2026-12-14	
-1086940	Baldur's Gate 3	pending	在线合作、热销游戏、热门新品	2026-10-06	2026-12-14	
-1089090	ONE PIECE: PIRATE WARRIORS 4	pending	本地合作	2026-10-06	2026-12-14	
-1091500	Cyberpunk 2077	pending	热销游戏、热门新品	2026-10-06	2026-12-07	
+1085510	Garfield Kart - Furious Racing	pending	双人对抗	2026-10-06	2026-12-21	
+1085660	Destiny 2	pending	双人合作	2026-10-06	2026-12-21	
+1086940	Baldur's Gate 3	pending	在线合作、热销游戏、热门新品	2026-10-06	2026-12-21	
+1089090	ONE PIECE: PIRATE WARRIORS 4	pending	本地合作	2026-10-06	2026-12-21	
+1091500	Cyberpunk 2077	pending	热销游戏、热门新品	2026-10-06	2026-12-21	
 1092790	Inscryption	pending	热销游戏、热门新品	2026-12-14	2026-12-14	
 1097840	Gears 5	pending	本地合作、轻恐怖合作	2026-11-23	2026-11-30	
-1101120	Gunsmith Simulator	pending	双人解谜	2026-10-06	2026-12-14	
+1101120	Gunsmith Simulator	pending	双人解谜	2026-10-06	2026-12-21	
 1122340	Chef Life: A Restaurant Simulator	pending	热销游戏	2026-10-19	2026-10-19	
 1123450	Chicory: A Colorful Tale	pending	双人解谜	2026-11-09	2026-11-09	
-1124180	Rail Route	pending	双人解谜	2026-10-06	2026-12-14	
+1124180	Rail Route	pending	双人解谜	2026-10-06	2026-12-21	
 1128860	Men of War II	pending	双人合作	2026-12-14	2026-12-14	
 1135230	Ember Knights	pending	本地合作	2026-10-19	2026-10-19	
 1136380	Ultimate Fishing® Simulator 2	pending	双人合作	2026-11-30	2026-11-30	
 1138850	Heavenly Bodies	pending	双人解谜	2026-10-06	2026-12-07	
-1142710	Total War: WARHAMMER III	pending	双人合作、在线合作、热销游戏、热门新品	2026-10-06	2026-12-14	
-1144200	Ready or Not	included	双人合作、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-14	
+1142710	Total War: WARHAMMER III	pending	双人合作、在线合作、热销游戏、热门新品	2026-10-06	2026-12-21	
+1144200	Ready or Not	included	双人合作、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-21	
 1144400	Senren＊Banka	pending	热销游戏	2026-10-26	2026-12-14	
-1145350	Hades II	pending	热销游戏、热门新品	2026-11-30	2026-11-30	
+1145350	Hades II	pending	热销游戏、热门新品	2026-11-30	2026-12-21	
 1145360	Hades	pending	热销游戏、热门新品	2026-11-30	2026-11-30	
-1151340	Fallout 76	pending	轻恐怖合作	2026-10-06	2026-12-14	
-1154030	Titan Quest II	pending	双人合作	2026-10-06	2026-12-14	
+1151340	Fallout 76	pending	轻恐怖合作	2026-10-06	2026-12-21	
+1154030	Titan Quest II	pending	双人合作	2026-10-06	2026-12-21	
 1158310	Crusader Kings III	pending	热销游戏、热门新品	2026-10-06	2026-11-30	
-1167630	Teardown	pending	双人解谜	2026-10-06	2026-12-14	
+1167630	Teardown	pending	双人解谜	2026-10-06	2026-12-21	
 1168660	Barro 2020	pending	双人对抗	2026-10-06	2026-12-07	
-1172470	Apex Legends™	pending	欢乐游戏、热销游戏、热门新品	2026-10-06	2026-12-14	
-1172620	Sea of Thieves: 2026 Edition	pending	在线合作、欢乐游戏	2026-10-06	2026-12-14	
-1174180	Red Dead Redemption 2	pending	热销游戏、热门新品	2026-10-06	2026-12-14	
-1178490	港詭實錄ParanormalHK	pending	双人解谜、欢乐游戏、轻恐怖合作	2026-10-06	2026-12-14	
+1172470	Apex Legends™	pending	欢乐游戏、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-21	
+1172620	Sea of Thieves: 2026 Edition	pending	在线合作、欢乐游戏	2026-10-06	2026-12-21	
+1174180	Red Dead Redemption 2	pending	热销游戏、热门新品	2026-10-06	2026-12-21	
+1178490	港詭實錄ParanormalHK	pending	双人解谜、欢乐游戏、轻恐怖合作	2026-10-06	2026-12-21	
 1180320	War of the Three Kingdoms	pending	在线合作、热销游戏	2026-10-19	2026-12-07	
 1180380	Stay Out	pending	轻恐怖合作	2026-10-26	2026-10-26	
-1190000	Car Mechanic Simulator 2021	pending	双人解谜	2026-10-06	2026-12-14	
-1190970	House Flipper 2	pending	双人合作、在线合作	2026-10-06	2026-12-14	
+1190000	Car Mechanic Simulator 2021	pending	双人解谜	2026-10-06	2026-12-21	
+1190970	House Flipper 2	pending	双人合作、在线合作	2026-10-06	2026-12-21	
 1196590	Resident Evil Village	pending	热销游戏	2026-10-26	2026-11-02	
 1203220	NARAKA: BLADEPOINT	pending	热销游戏、热门新品	2026-10-06	2026-12-14	
-1203620	Enshrouded	included	人工核验、在线合作、热销游戏、热门新品	2026-10-06	2026-12-14	
-1206610	Rubber Bandits	pending	双人对抗、本地合作、欢乐游戏	2026-10-06	2026-12-14	
-1209970	Blind Descent	pending	轻恐怖合作	2026-12-07	2026-12-14	
-1211600	ZED ZONE	pending	在线合作、热销游戏、热门新品	2026-11-09	2026-12-14	
-1217060	Gunfire Reborn	included	人工核验、在线合作、热销游戏、热门新品	2026-10-06	2026-12-14	
-1222140	Detroit: Become Human	pending	热销游戏、热门新品	2026-10-06	2026-11-30	
+1203620	Enshrouded	included	人工核验、在线合作、热销游戏、热门新品	2026-10-06	2026-12-21	
+1206610	Rubber Bandits	pending	双人对抗、本地合作、欢乐游戏	2026-10-06	2026-12-21	
+1209970	Blind Descent	pending	轻恐怖合作	2026-12-07	2026-12-21	
+1211600	ZED ZONE	pending	在线合作、热销游戏、热门新品	2026-11-09	2026-12-21	
+1217060	Gunfire Reborn	included	人工核验、在线合作、热销游戏、热门新品	2026-10-06	2026-12-21	
+1222140	Detroit: Become Human	pending	热销游戏、热门新品	2026-10-06	2026-12-21	
 1222670	The Sims™ 4	pending	热门新品	2026-11-23	2026-11-23	
 1222680	Need for Speed™ Heat	pending	在线合作、热销游戏	2026-11-23	2026-11-30	
-1222700	A Way Out	included	人工核验、在线合作、本地合作	2026-10-06	2026-12-14	
+1222700	A Way Out	included	人工核验、在线合作、本地合作、热销游戏	2026-10-06	2026-12-21	
 1223910	Tennis World Tour 2	pending	双人对抗	2026-12-07	2026-12-14	
-1225560	Unravel	pending	双人解谜	2026-10-06	2026-12-14	
-1225570	Unravel Two	included	人工核验、双人合作、双人解谜、本地合作	2026-10-06	2026-12-14	
-1228610	KARLSON	pending	热门愿望单	2026-10-06	2026-12-14	
-1237950	STAR WARS™ Battlefront™ II	pending	双人合作	2026-10-06	2026-12-14	
-1237970	Titanfall® 2	pending	双人合作、热销游戏、热门新品	2026-10-06	2026-12-14	
-1238060	Dead Space™ 3	pending	轻恐怖合作	2026-11-23	2026-11-30	
+1225560	Unravel	pending	双人解谜	2026-10-06	2026-12-21	
+1225570	Unravel Two	included	人工核验、双人合作、双人解谜、本地合作	2026-10-06	2026-12-21	
+1228610	KARLSON	pending	热门愿望单	2026-10-06	2026-12-21	
+1237950	STAR WARS™ Battlefront™ II	pending	双人合作	2026-10-06	2026-12-21	
+1237970	Titanfall® 2	pending	双人合作、热销游戏、热门新品	2026-10-06	2026-12-21	
+1238060	Dead Space™ 3	pending	轻恐怖合作	2026-11-23	2026-12-21	
 1238810	Battlefield™ V	pending	热销游戏、热门新品	2026-11-23	2026-11-30	
 1238840	Battlefield™ 1	pending	热销游戏、热门新品	2026-11-23	2026-11-30	
-1239080	Door Kickers 2: Task Force North	pending	双人合作	2026-10-06	2026-12-14	
-1239260	Barro F	pending	双人对抗	2026-10-06	2026-12-14	
-1242980	KeyWe	included	人工核验、双人解谜	2026-10-06	2026-12-14	
-1243830	Overcooked! All You Can Eat	pending	双人对抗、在线合作、本地合作、欢乐游戏、热销游戏、热门新品	2026-10-06	2026-12-14	
-1243960	Unspottable	pending	双人对抗	2026-10-06	2026-12-14	
+1239080	Door Kickers 2: Task Force North	pending	双人合作	2026-10-06	2026-12-21	
+1239260	Barro F	pending	双人对抗	2026-10-06	2026-12-21	
+1242980	KeyWe	included	人工核验、双人解谜	2026-10-06	2026-12-21	
+1243830	Overcooked! All You Can Eat	pending	双人对抗、在线合作、本地合作、欢乐游戏、热销游戏、热门新品	2026-10-06	2026-12-21	
+1243960	Unspottable	pending	双人对抗	2026-10-06	2026-12-21	
 1244090	Sea of Stars: Sunset Edition	pending	本地合作	2026-11-02	2026-12-14	
-1245620	ELDEN RING	pending	双人合作、在线合作、热销游戏、热门新品	2026-10-06	2026-12-14	
+1245620	ELDEN RING	pending	双人合作、在线合作、热销游戏、热门新品	2026-10-06	2026-12-21	
 1256670	Library Of Ruina	pending	热销游戏	2026-10-06	2026-10-06	
-1257610	Prison Architect 2	pending	热门愿望单	2026-10-06	2026-12-14	
-1260320	Party Animals	pending	双人对抗、在线合作、本地合作、欢乐游戏、热销游戏、热门新品	2026-10-06	2026-12-14	
+1257610	Prison Architect 2	pending	热门愿望单	2026-10-06	2026-12-21	
+1260320	Party Animals	pending	双人对抗、在线合作、本地合作、欢乐游戏、热销游戏、热门新品	2026-10-06	2026-12-21	
 1267540	WRC 9 FIA World Rally Championship	pending	热销游戏	2026-12-14	2026-12-14	
-1271700	HOT WHEELS UNLEASHED™	pending	双人对抗	2026-10-06	2026-12-14	
+1271700	HOT WHEELS UNLEASHED™	pending	双人对抗	2026-10-06	2026-12-21	
 1272080	PAYDAY 3	pending	在线合作、热销游戏	2026-11-09	2026-11-09	
 1273400	Construction Simulator	pending	在线合作	2026-10-06	2026-10-06	
-1274570	DEVOUR	included	双人解谜、在线合作、轻恐怖合作	2026-10-06	2026-12-14	
+1274570	DEVOUR	included	双人解谜、在线合作、轻恐怖合作	2026-10-06	2026-12-21	
 1276760	DRAGON BALL: THE BREAKERS	pending	欢乐游戏	2026-10-12	2026-11-02	
-1280190	Falling Frontier	pending	热门愿望单	2026-10-06	2026-12-14	
-1280930	Astral Ascent	pending	本地合作	2026-10-06	2026-12-07	
-1282100	REMNANT II®	included	双人合作、在线合作、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-14	
+1280190	Falling Frontier	pending	热门愿望单	2026-10-06	2026-12-21	
+1280930	Astral Ascent	pending	本地合作	2026-10-06	2026-12-21	
+1282100	REMNANT II®	included	双人合作、在线合作、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-21	
 1284210	Guild Wars 2®	pending	在线合作	2026-10-19	2026-11-30	
-1285190	Borderlands 4	pending	双人合作、在线合作、欢乐游戏、热销游戏	2026-10-06	2026-12-14	
-1286580	Ship of Fools	included	人工核验、本地合作、欢乐游戏	2026-10-06	2026-12-14	
+1285190	Borderlands 4	pending	双人合作、在线合作、欢乐游戏、热销游戏	2026-10-06	2026-12-21	
+1286580	Ship of Fools	included	人工核验、本地合作、欢乐游戏	2026-10-06	2026-12-21	
 1286680	Tiny Tina's Wonderlands	included	人工核验、本地合作	2026-10-06	2026-11-16	
-1289670	EA Play	pending	双人解谜	2026-10-06	2026-12-14	
+1289670	EA Play	pending	双人解谜	2026-10-06	2026-12-21	
 1290000	PowerWash Simulator	pending	欢乐游戏	2026-10-06	2026-10-12	
-1302240	Labyrinthine	included	双人解谜、轻恐怖合作	2026-10-06	2026-12-14	
-1304930	The Outlast Trials	included	双人合作、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-14	
+1302240	Labyrinthine	included	双人解谜、轻恐怖合作	2026-10-06	2026-12-21	
+1304930	The Outlast Trials	included	双人合作、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-21	
 1307090	Barro Racing	pending	双人对抗	2026-10-06	2026-12-14	
-1313230	Beautiful Light	pending	热门愿望单	2026-10-06	2026-12-14	
+1313230	Beautiful Light	pending	热门愿望单	2026-10-06	2026-12-21	
 1324530	Warhammer 40,000: Shootas, Blood & Teef	pending	双人对抗	2026-10-06	2026-11-16	
 1324780	Easy Red 2	pending	热销游戏	2026-11-16	2026-11-16	
-1325200	Nioh 2 – The Complete Edition	pending	双人合作	2026-10-06	2026-12-14	
-1326470	Sons Of The Forest	pending	热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-14	
-1329410	雀魂麻將(MahjongSoul)	pending	热销游戏、热门新品	2026-10-12	2026-12-07	
-1329500	SpiderHeck	pending	双人对抗	2026-10-06	2026-12-14	
+1325200	Nioh 2 – The Complete Edition	pending	双人合作	2026-10-06	2026-12-21	
+1326470	Sons Of The Forest	pending	热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-21	
+1329410	雀魂麻將(MahjongSoul)	pending	热销游戏、热门新品	2026-10-12	2026-12-21	
+1329500	SpiderHeck	pending	双人对抗	2026-10-06	2026-12-21	
 1332430	Chip ‘n Clawz vs. The Brainioids	pending	双人对抗	2026-10-06	2026-11-30	
-1332720	Thief Simulator 2	pending	双人合作	2026-10-06	2026-12-14	
-1335790	Operation: Tango	included	人工核验、双人解谜	2026-10-06	2026-12-14	
-1340720	State of Decay 3	pending	热门愿望单	2026-10-06	2026-12-14	
-1341290	We Were Here Forever	included	人工核验、双人解谜、轻恐怖合作	2026-10-06	2026-12-14	
-1346010	RiMS Racing	pending	双人对抗	2026-10-06	2026-12-07	
-1361210	Warhammer 40,000: Darktide	pending	双人合作、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-14	
-1361510	Teenage Mutant Ninja Turtles: Shredder's Revenge	included	本地合作	2026-10-06	2026-11-23	
+1332720	Thief Simulator 2	pending	双人合作	2026-10-06	2026-12-21	
+1335790	Operation: Tango	included	人工核验、双人解谜	2026-10-06	2026-12-21	
+1340720	State of Decay 3	pending	热门愿望单	2026-10-06	2026-12-21	
+1341290	We Were Here Forever	included	人工核验、双人解谜、轻恐怖合作	2026-10-06	2026-12-21	
+1346010	RiMS Racing	pending	双人对抗	2026-10-06	2026-12-21	
+1361210	Warhammer 40,000: Darktide	pending	双人合作、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-21	
+1361510	Teenage Mutant Ninja Turtles: Shredder's Revenge	included	本地合作	2026-10-06	2026-12-21	
 1364690	First Racer	pending	双人对抗	2026-10-26	2026-12-07	
-1364780	Street Fighter™ 6	pending	双人对抗、热销游戏、热门新品	2026-10-06	2026-12-14	
-1367080	MOBILE SUIT GUNDAM BATTLE OPERATION 2	pending	双人合作	2026-10-06	2026-12-14	
+1364780	Street Fighter™ 6	pending	双人对抗、热销游戏、热门新品	2026-10-06	2026-12-21	
+1367080	MOBILE SUIT GUNDAM BATTLE OPERATION 2	pending	双人合作	2026-10-06	2026-12-21	
 1369370	Combat Mission Shock Force 2	pending	双人对抗	2026-11-02	2026-11-30	
-1371980	No Rest for the Wicked	pending	在线合作、热销游戏、热门新品	2026-10-06	2026-12-14	
-1372110	JoJo's Bizarre Adventure: All-Star Battle R	pending	本地合作	2026-10-06	2026-12-14	
+1371980	No Rest for the Wicked	pending	在线合作、热销游戏、热门新品	2026-10-06	2026-12-21	
+1372110	JoJo's Bizarre Adventure: All-Star Battle R	pending	本地合作	2026-10-06	2026-12-21	
 1372280	MELTY BLOOD: TYPE LUMINA	pending	热销游戏	2026-12-14	2026-12-14	
-1373910	Anvil Empires	pending	热门愿望单	2026-10-06	2026-12-14	
+1373910	Anvil Empires	pending	热门愿望单	2026-10-06	2026-12-21	
 1374490	RuneScape: Dragonwilds	pending	双人合作、在线合作、热门新品	2026-10-06	2026-12-14	
-1384160	GUILTY GEAR -STRIVE-	pending	双人对抗	2026-10-06	2026-12-14	
-1392860	Little Nightmares III	pending	双人解谜、轻恐怖合作	2026-10-06	2026-12-14	
+1384160	GUILTY GEAR -STRIVE-	pending	双人对抗	2026-10-06	2026-12-21	
+1392860	Little Nightmares III	pending	双人解谜、轻恐怖合作	2026-10-06	2026-12-21	
 1407200	World of Tanks	pending	热销游戏、热门新品	2026-12-07	2026-12-14	
-1416070	beta decay	pending	热门愿望单	2026-10-06	2026-12-14	
-1422450	Deadlock	pending	热门愿望单	2026-10-06	2026-12-14	
-1426210	It Takes Two	excluded	初始候选、双人合作、双人解谜、在线合作、本地合作、热销游戏、热门新品	2026-10-06	2026-12-14	以夫妻关系与婚姻修复为核心叙事，不符合项目收录约定。
-1430190	Killing Floor 3	pending	轻恐怖合作	2026-10-26	2026-12-14	
+1416070	beta decay	pending	热门愿望单	2026-10-06	2026-12-21	
+1422450	Deadlock	pending	热门愿望单	2026-10-06	2026-12-21	
+1426210	It Takes Two	excluded	初始候选、双人合作、双人解谜、在线合作、本地合作、热销游戏、热门新品	2026-10-06	2026-12-21	以夫妻关系与婚姻修复为核心叙事，不符合项目收录约定。
+1430190	Killing Floor 3	pending	轻恐怖合作	2026-10-26	2026-12-21	
 1432050	Nobody Saves the World	pending	本地合作	2026-10-19	2026-10-19	
 1433140	The Texas Chain Saw Massacre	pending	轻恐怖合作	2026-11-02	2026-11-02	
-1435790	Escape Simulator	included	双人解谜	2026-10-06	2026-12-14	
-1436700	Trine 5: A Clockwork Conspiracy	included	本地合作	2026-10-06	2026-12-14	
-1445790	Make Way	pending	双人对抗	2026-10-06	2026-12-14	
-1446780	MONSTER HUNTER RISE	included	人工核验、在线合作、热销游戏、热门新品	2026-10-06	2026-12-14	
+1435790	Escape Simulator	included	双人解谜	2026-10-06	2026-12-21	
+1436700	Trine 5: A Clockwork Conspiracy	included	本地合作	2026-10-06	2026-12-21	
+1445790	Make Way	pending	双人对抗	2026-10-06	2026-12-21	
+1446780	MONSTER HUNTER RISE	included	人工核验、在线合作、热销游戏、热门新品	2026-10-06	2026-12-21	
 1449110	The Outer Worlds 2	pending	双人合作	2026-11-16	2026-11-16	
 1449690	The Walking Dead: The Telltale Definitive Series	pending	热销游戏	2026-10-26	2026-10-26	
-1449850	Yu-Gi-Oh! Master Duel	pending	热销游戏、热门新品	2026-10-06	2026-12-14	
-1451190	Undisputed	pending	双人对抗	2026-10-06	2026-12-14	
+1449850	Yu-Gi-Oh! Master Duel	pending	热销游戏、热门新品	2026-10-06	2026-12-21	
+1451190	Undisputed	pending	双人对抗	2026-10-06	2026-12-21	
 1455630	THE GAME OF LIFE 2	pending	双人对抗	2026-10-19	2026-10-26	
 1462040	FINAL FANTASY VII REMAKE INTERGRADE	pending	热销游戏、热门新品	2026-10-06	2026-11-30	
-1466860	Age of Empires IV: Anniversary Edition	pending	双人合作、在线合作、热销游戏、热门新品	2026-10-06	2026-12-14	
+1466860	Age of Empires IV: Anniversary Edition	pending	双人合作、在线合作、热销游戏、热门新品	2026-10-06	2026-12-21	
 1468810	鬼谷八荒 Tale of Immortal	pending	热销游戏	2026-12-14	2026-12-14	
-1478500	Big Walk	included	人工核验、欢乐游戏、热销游戏、热门新品	2026-10-06	2026-12-14	
+1478500	Big Walk	included	人工核验、欢乐游戏、热销游戏、热门新品	2026-10-06	2026-12-21	
 1481170	ZEPHON	pending	轻恐怖合作	2026-11-02	2026-12-14	
-1483870	Draw & Guess	pending	双人解谜、在线合作、欢乐游戏、热销游戏	2026-10-06	2026-12-14	
-1498570	THE KING OF FIGHTERS XV	pending	双人对抗	2026-10-06	2026-12-14	
-1509960	PICO PARK	included	双人解谜、本地合作、欢乐游戏、轻恐怖合作	2026-10-06	2026-12-14	
-1515210	The Past Within	included	人工核验、双人解谜、本地合作、轻恐怖合作	2026-10-06	2026-12-14	
+1483870	Draw & Guess	pending	双人解谜、在线合作、欢乐游戏、热销游戏	2026-10-06	2026-12-21	
+1498570	THE KING OF FIGHTERS XV	pending	双人对抗	2026-10-06	2026-12-21	
+1509960	PICO PARK	included	双人解谜、本地合作、欢乐游戏、轻恐怖合作	2026-10-06	2026-12-21	
+1515210	The Past Within	included	人工核验、双人解谜、本地合作、轻恐怖合作	2026-10-06	2026-12-21	
 1517290	Battlefield™ 2042	pending	热销游戏	2026-11-23	2026-11-30	
 1522820	Orcs Must Die! 3	included	人工核验	2026-10-06	2026-10-06	
 1527950	Wartales	pending	在线合作	2026-12-14	2026-12-14	
 1532200	Mars First Logistics	pending	双人解谜	2026-10-19	2026-12-07	
-1538550	LEGO® Voyagers	pending	双人解谜、本地合作	2026-10-06	2026-12-14	
+1538550	LEGO® Voyagers	pending	双人解谜、本地合作	2026-10-06	2026-12-21	
 1547000	Grand Theft Auto: San Andreas – The Definitive Edition	pending	热销游戏、热门新品	2026-11-16	2026-11-16	
-1551360	Forza Horizon 5	pending	双人合作、在线合作、热销游戏、热门新品	2026-10-06	2026-12-14	
+1551360	Forza Horizon 5	pending	双人合作、在线合作、热销游戏、热门新品	2026-10-06	2026-12-21	
 1551980	Clive Barker's Hellraiser: Revival	pending	热销游戏、热门愿望单、热门新品	2026-10-06	2026-10-19	
-1557740	ROUNDS	included	人工核验、双人对抗	2026-10-06	2026-12-14	
+1557740	ROUNDS	included	人工核验、双人对抗	2026-10-06	2026-12-21	
 1562420	FOREWARNED	included	人工核验	2026-10-06	2026-10-06	
-1566200	Tape to Tape	pending	本地合作	2026-10-26	2026-12-14	
-1568590	Goose Goose Duck	pending	本地合作、欢乐游戏	2026-10-06	2026-12-14	
+1566200	Tape to Tape	pending	本地合作	2026-10-26	2026-12-21	
+1568590	Goose Goose Duck	pending	本地合作、欢乐游戏	2026-10-06	2026-12-21	
 1573550	LEGO® Skylines	pending	热门愿望单	2026-11-16	2026-12-07	
-1575940	Sins of a Solar Empire II	pending	双人合作	2026-10-06	2026-12-14	
+1575940	Sins of a Solar Empire II	pending	双人合作	2026-10-06	2026-12-21	
 1577120	The Quarry	pending	轻恐怖合作	2026-10-06	2026-12-07	
-1579420	Guardians of the Wild Sky	pending	热门愿望单	2026-10-06	2026-12-14	
+1579420	Guardians of the Wild Sky	pending	热门愿望单	2026-10-06	2026-12-21	
 1584090	Touhou Mystia's Izakaya	pending	热销游戏	2026-10-19	2026-10-19	
-1586260	BLACKFROST: The Long Dark 2	pending	热门愿望单	2026-10-06	2026-12-14	
+1586260	BLACKFROST: The Long Dark 2	pending	双人合作、热门愿望单	2026-10-06	2026-12-21	
 1588550	Cairn	pending	热销游戏、热门新品	2026-11-02	2026-12-14	
-1592290	Paranoia Place: Escape Together	pending	双人解谜	2026-10-06	2026-12-14	
+1592290	Paranoia Place: Escape Together	pending	双人解谜	2026-10-06	2026-12-21	
 1593500	God of War	pending	热销游戏、热门新品	2026-11-23	2026-11-23	
-1599600	PlateUp!	included	人工核验、在线合作、本地合作	2026-10-06	2026-12-14	
-1599660	Sackboy™: A Big Adventure	pending	本地合作	2026-10-06	2026-12-14	
+1599600	PlateUp!	included	人工核验、在线合作、本地合作	2026-10-06	2026-12-21	
+1599660	Sackboy™: A Big Adventure	pending	本地合作	2026-10-06	2026-12-21	
 1604030	V Rising	pending	在线合作	2026-11-02	2026-11-02	
 1606340	Conquest of Elysium 5	pending	双人对抗	2026-11-23	2026-11-23	
 1607680	Bread & Fred	included	人工核验	2026-10-06	2026-10-06	
-1614330	Crowsworn	pending	热门愿望单	2026-10-06	2026-12-14	
+1614330	Crowsworn	pending	热门愿望单	2026-10-06	2026-12-21	
 1621690	Core Keeper	included	人工核验、在线合作	2026-10-06	2026-10-19	
-1623730	Palworld	included	在线合作、热销游戏、热门新品	2026-10-06	2026-12-14	
-1637460	TankRat	pending	热门愿望单	2026-12-14	2026-12-14	
-1641700	Moving Out 2	included	双人合作、双人解谜、本地合作	2026-10-06	2026-12-14	
+1623730	Palworld	included	在线合作、热销游戏、热门新品	2026-10-06	2026-12-21	
+1637460	TankRat	pending	热门愿望单	2026-12-14	2026-12-21	
+1641700	Moving Out 2	included	双人合作、双人解谜、本地合作	2026-10-06	2026-12-21	
 1643320	S.T.A.L.K.E.R. 2: Heart of Chornobyl	pending	热销游戏、热门新品	2026-12-07	2026-12-07	
 1644320	Railway Empire 2	pending	双人合作	2026-11-16	2026-11-16	
 1649080	Two Point Campus	pending	热销游戏	2026-10-12	2026-10-12	
 1649240	Returnal™	pending	轻恐怖合作	2026-11-16	2026-11-30	
-1650010	RIDE 5	pending	双人对抗	2026-10-06	2026-12-14	
-1659040	HITMAN World of Assassination	pending	欢乐游戏、热销游戏	2026-10-06	2026-12-14	
-1659420	UNCHARTED™: Legacy of Thieves Collection	pending	欢乐游戏、热销游戏、热门新品	2026-10-06	2026-12-14	
-1659600	Teenage Mutant Ninja Turtles: The Cowabunga Collection	pending	双人对抗	2026-10-12	2026-12-14	
+1650010	RIDE 5	pending	双人对抗	2026-10-06	2026-12-21	
+1659040	HITMAN World of Assassination	pending	欢乐游戏、热销游戏	2026-10-06	2026-12-21	
+1659420	UNCHARTED™: Legacy of Thieves Collection	pending	欢乐游戏、热销游戏、热门新品	2026-10-06	2026-12-21	
+1659600	Teenage Mutant Ninja Turtles: The Cowabunga Collection	pending	双人对抗	2026-10-12	2026-12-21	
 1667040	Under a Rock	pending	热门愿望单	2026-11-02	2026-12-14	
 1669000	Age of Wonders 4	pending	热销游戏、热门新品	2026-11-09	2026-11-16	
-1672970	Minecraft Dungeons	pending	欢乐游戏、热门新品	2026-10-06	2026-12-14	
-1676840	For The King II	pending	双人合作、双人对抗、在线合作、本地合作、热销游戏	2026-10-06	2026-12-14	
+1672970	Minecraft Dungeons	pending	欢乐游戏、热门新品	2026-10-06	2026-12-21	
+1676840	For The King II	pending	双人合作、双人对抗、在线合作、本地合作、热销游戏	2026-10-06	2026-12-21	
 1677110	Lightyear Frontier	pending	在线合作	2026-11-09	2026-11-09	
 1677280	Company of Heroes 3	pending	双人合作、热销游戏、热门新品	2026-11-09	2026-11-16	
-1686940	Bopl Battle	pending	双人对抗	2026-10-06	2026-12-14	
-1687540	Showa American Story	pending	热门愿望单	2026-10-06	2026-12-14	
+1686940	Bopl Battle	pending	双人对抗	2026-10-06	2026-12-21	
+1687540	Showa American Story	pending	热门愿望单	2026-10-06	2026-12-21	
 1687950	Persona 5 Royal	pending	热销游戏、热门新品	2026-10-06	2026-11-30	
-1689620	BLEACH Rebirth of Souls	pending	双人对抗	2026-10-06	2026-12-14	
+1689620	BLEACH Rebirth of Souls	pending	双人对抗	2026-10-06	2026-12-21	
 1693980	Dead Space	pending	热销游戏	2026-11-23	2026-11-23	
-1699480	KLETKA	pending	轻恐怖合作	2026-10-06	2026-12-14	
+1699480	KLETKA	pending	轻恐怖合作	2026-10-06	2026-12-21	
 1710580	MotoGP™22	pending	双人对抗	2026-10-19	2026-10-26	
-1731290	SPINE - This is Gun Fu	pending	热门愿望单	2026-10-19	2026-12-14	
+1731290	SPINE - This is Gun Fu	pending	热门愿望单	2026-10-19	2026-12-21	
 1752080	HUNGER	pending	热销游戏、热门愿望单、热门新品	2026-10-06	2026-12-07	
-1757350	ILL	pending	热门愿望单	2026-10-06	2026-12-14	
+1757350	ILL	pending	热门愿望单	2026-10-06	2026-12-21	
 1766740	Choo-Choo Charles	pending	轻恐怖合作	2026-10-19	2026-11-02	
-1770490	PAW Patrol: Grand Prix	pending	双人对抗	2026-10-06	2026-12-14	
-1771300	Kingdom Come: Deliverance II	pending	热销游戏、热门新品	2026-10-06	2026-11-30	
-1774880	Blight: Survival	pending	热门愿望单	2026-10-06	2026-12-14	
-1778820	TEKKEN 8	pending	双人对抗	2026-10-06	2026-12-14	
+1770490	PAW Patrol: Grand Prix	pending	双人对抗	2026-10-06	2026-12-21	
+1771300	Kingdom Come: Deliverance II	pending	热销游戏、热门新品	2026-10-06	2026-12-21	
+1774880	Blight: Survival	pending	热门愿望单	2026-10-06	2026-12-21	
+1778820	TEKKEN 8	pending	双人对抗	2026-10-06	2026-12-21	
 1781350	Fireboy & Watergirl: Fairy Tales	pending	双人解谜	2026-10-06	2026-10-12	
-1785650	TopSpin 2K25	pending	双人对抗	2026-10-06	2026-12-14	
-1790600	DRAGON BALL: Sparking! ZERO	pending	双人对抗	2026-10-06	2026-12-14	
-1794680	Vampire Survivors	pending	本地合作	2026-10-06	2026-12-14	
+1785650	TopSpin 2K25	pending	双人对抗	2026-10-06	2026-12-21	
+1790600	DRAGON BALL: Sparking! ZERO	pending	双人对抗	2026-10-06	2026-12-21	
+1794680	Vampire Survivors	pending	本地合作	2026-10-06	2026-12-21	
 1797610	Barro 22	pending	双人对抗	2026-10-06	2026-12-14	
-1799840	Queen's Domain	pending	热销游戏、热门新品	2026-11-09	2026-12-14	
-1801110	BOKURA	included	人工核验、双人解谜	2026-10-06	2026-12-14	
-1802330	INVITATION To FEAR	pending	双人解谜	2026-10-12	2026-12-14	
+1799840	Queen's Domain	pending	热销游戏、热门新品	2026-11-09	2026-12-21	
+1801110	BOKURA	included	人工核验、双人解谜	2026-10-06	2026-12-21	
+1802330	INVITATION To FEAR	pending	双人解谜	2026-10-12	2026-12-21	
 1812090	Escape Academy	included	人工核验、双人解谜	2026-10-06	2026-11-23	
-1817070	Marvel’s Spider-Man Remastered	pending	欢乐游戏、热销游戏、热门新品	2026-10-06	2026-12-14	
+1817070	Marvel’s Spider-Man Remastered	pending	欢乐游戏、热销游戏、热门新品	2026-10-06	2026-12-21	
 1817190	Marvel’s Spider-Man: Miles Morales	pending	热销游戏	2026-11-23	2026-11-23	
-1818140	Den of Wolves	pending	热门愿望单	2026-10-06	2026-12-14	
-1846700	Witchbrook	pending	热门愿望单	2026-10-06	2026-12-14	
+1818140	Den of Wolves	pending	热门愿望单	2026-10-06	2026-12-21	
+1846700	Witchbrook	pending	热门愿望单	2026-10-06	2026-12-21	
 1850570	DEATH STRANDING DIRECTOR'S CUT	pending	热销游戏	2026-11-23	2026-11-23	
-1850740	Ghost Watchers	pending	双人解谜、轻恐怖合作	2026-10-06	2026-12-07	
-1858650	In Sink: A Co-op Escape Adventure	pending	双人解谜	2026-10-06	2026-12-14	
+1850740	Ghost Watchers	pending	双人解谜、轻恐怖合作	2026-10-06	2026-12-21	
+1858650	In Sink: A Co-op Escape Adventure	pending	双人解谜	2026-10-06	2026-12-21	
 1863430	Dragonkin: The Banished	pending	本地合作	2026-11-16	2026-11-16	
 1867240	WARDOGS	pending	热销游戏	2026-10-06	2026-11-16	
-1868140	DAVE THE DIVER	pending	热销游戏、热门新品	2026-10-06	2026-10-12	
+1868140	DAVE THE DIVER	pending	热销游戏、热门新品	2026-10-06	2026-12-21	
 1876890	Wandering Sword	pending	热销游戏、热门新品	2026-10-26	2026-11-02	
-1879330	WARRIORS OROCHI 3 Ultimate Definitive Edition	pending	双人对抗、本地合作	2026-10-06	2026-12-14	
+1879330	WARRIORS OROCHI 3 Ultimate Definitive Edition	pending	双人对抗、本地合作	2026-10-06	2026-12-21	
 1888160	ARMORED CORE™ VI FIRES OF RUBICON™	pending	热销游戏、热门新品	2026-12-14	2026-12-14	
-1888930	The Last of Us™ Part I	pending	热销游戏、热门新品	2026-10-06	2026-11-30	
-1903340	Clair Obscur: Expedition 33	pending	热销游戏、热门新品	2026-11-02	2026-11-09	
-1904480	Absolum	pending	本地合作	2026-10-06	2026-12-14	
-1910150	Walk of Life	pending	双人对抗、欢乐游戏	2026-11-02	2026-12-14	
-1912410	Minecraft Dungeons II	pending	双人合作	2026-10-06	2026-12-14	
+1888930	The Last of Us™ Part I	pending	热销游戏、热门新品	2026-10-06	2026-12-21	
+1903340	Clair Obscur: Expedition 33	pending	热销游戏、热门新品	2026-11-02	2026-12-21	
+1904480	Absolum	pending	本地合作	2026-10-06	2026-12-21	
+1910150	Walk of Life	pending	双人对抗、本地合作、欢乐游戏	2026-11-02	2026-12-21	
+1912410	Minecraft Dungeons II	pending	双人合作	2026-10-06	2026-12-21	
 1919470	Atari 50: The Anniversary Celebration	pending	双人对抗	2026-11-16	2026-11-23	
-1922560	Plants vs. Zombies™ Garden Warfare 2: Deluxe Edition	pending	双人合作、欢乐游戏	2026-10-06	2026-12-14	
+1922560	Plants vs. Zombies™ Garden Warfare 2: Deluxe Edition	pending	双人合作、欢乐游戏	2026-10-06	2026-12-21	
 1929610	Demonologist	included	轻恐怖合作	2026-10-06	2026-11-23	
-1938090	Call of Duty®	pending	双人合作、在线合作、热销游戏、热门新品	2026-10-12	2026-12-14	
-1940080	Rooted	pending	热门愿望单	2026-10-06	2026-12-14	
-1942280	Brotato	pending	本地合作、热销游戏、热门新品	2026-10-06	2026-12-14	
-1943950	Escape the Backrooms	included	在线合作、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-14	
+1938090	Call of Duty®	pending	双人合作、在线合作、热销游戏、热门新品	2026-10-12	2026-12-21	
+1940080	Rooted	pending	热门愿望单	2026-10-06	2026-12-21	
+1942280	Brotato	pending	本地合作、热销游戏、热门新品	2026-10-06	2026-12-21	
+1943950	Escape the Backrooms	included	在线合作、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-21	
 1951230	Pizza Possum	pending	本地合作	2026-11-02	2026-11-09	
-1952620	The Lost Wild	pending	热门愿望单	2026-10-06	2026-12-14	
+1952620	The Lost Wild	pending	热门愿望单	2026-10-06	2026-12-21	
 1956040	Kingdom Eighties	pending	本地合作	2026-10-19	2026-10-19	
 1958600	Barro F22	pending	双人对抗	2026-10-06	2026-11-23	
-1962663	Call of Duty®: Warzone™	pending	双人合作、在线合作、热销游戏、热门新品	2026-10-12	2026-12-14	
-1962700	Subnautica 2	pending	双人合作、热门新品、轻恐怖合作	2026-10-06	2026-12-14	
-1966720	Lethal Company	included	轻恐怖合作	2026-10-06	2026-12-14	
-1967630	Survival: Fountain of Youth	pending	双人解谜	2026-11-09	2026-12-14	
+1962663	Call of Duty®: Warzone™	pending	双人合作、在线合作、热销游戏、热门新品	2026-10-12	2026-12-21	
+1962700	Subnautica 2	pending	双人合作、热门新品、轻恐怖合作	2026-10-06	2026-12-21	
+1966720	Lethal Company	included	轻恐怖合作	2026-10-06	2026-12-21	
+1967630	Survival: Fountain of Youth	pending	双人解谜	2026-11-09	2026-12-21	
 1969370	LEGO® Party!	pending	本地合作	2026-12-14	2026-12-14	
-1969870	Battle Teams 2	pending	双人合作	2026-10-06	2026-12-14	
-1971870	Mortal Kombat 1	pending	双人对抗、本地合作	2026-10-06	2026-12-14	
-1973530	Limbus Company	pending	热销游戏、热门新品	2026-10-06	2026-12-14	
+1969870	Battle Teams 2	pending	双人合作	2026-10-06	2026-12-21	
+1971870	Mortal Kombat 1	pending	双人对抗、本地合作、轻恐怖合作	2026-10-06	2026-12-21	
+1973530	Limbus Company	pending	热销游戏、热门新品	2026-10-06	2026-12-21	
 1982340	Blanc	included	人工核验	2026-10-06	2026-10-06	
 1985810	Call of Duty®: Black Ops Cold War	pending	在线合作、热销游戏	2026-11-23	2026-11-30	
-1987080	Inside the Backrooms	included	双人解谜、轻恐怖合作	2026-10-06	2026-12-14	
+1987080	Inside the Backrooms	included	双人解谜、轻恐怖合作	2026-10-06	2026-12-21	
 1990740	Barro GT	pending	双人对抗	2026-10-26	2026-10-26	
 1993180	Quilts and Cats of Calico	pending	双人对抗	2026-11-09	2026-11-23	
 1999520	CATO: Buttered Cat	pending	本地合作	2026-10-26	2026-10-26	
 2000950	Call of Duty®: Modern Warfare®	pending	在线合作	2026-10-26	2026-11-02	
-2001120	Split Fiction	included	人工核验、双人合作、在线合作、本地合作、欢乐游戏、热销游戏、热门新品	2026-10-06	2026-12-14	
+2001120	Split Fiction	included	人工核验、双人合作、在线合作、本地合作、欢乐游戏、热销游戏、热门新品	2026-10-06	2026-12-21	
 2008410	Garfield Lasagna Party	pending	双人对抗	2026-11-23	2026-11-30	
 2012320	Parallel Experiment	pending	双人解谜	2026-10-06	2026-12-14	
 2015270	Rotwood	pending	本地合作	2026-11-23	2026-11-23	
 2016590	Dark and Darker	pending	在线合作、热销游戏	2026-10-12	2026-10-19	
-2050420	ARK 2	pending	热门愿望单	2026-10-06	2026-12-14	
-2050650	Resident Evil 4	pending	热销游戏、热门新品	2026-10-06	2026-12-14	
-2051120	HOT WHEELS UNLEASHED™ 2 - Turbocharged	pending	双人对抗	2026-10-06	2026-12-14	
+2050420	ARK 2	pending	热门愿望单	2026-10-06	2026-12-21	
+2050650	Resident Evil 4	pending	热销游戏、热门新品	2026-10-06	2026-12-21	
+2051120	HOT WHEELS UNLEASHED™ 2 - Turbocharged	pending	双人对抗	2026-10-06	2026-12-21	
 2054970	Dragon's Dogma 2	pending	热销游戏、热门新品	2026-10-12	2026-12-07	
-2058750	Monster Energy Supercross - The Official Videogame 6	pending	双人对抗	2026-11-30	2026-12-14	
-2059810	Richman 4	pending	双人对抗	2026-10-06	2026-12-14	
+2058750	Monster Energy Supercross - The Official Videogame 6	pending	双人对抗	2026-11-30	2026-12-21	
+2059810	Richman 4	pending	双人对抗	2026-10-06	2026-12-21	
 2062430	BALL x PIT	pending	热销游戏	2026-11-16	2026-11-16	
 2067350	Phantom Breaker: Battle Grounds Ultimate	pending	双人对抗	2026-10-06	2026-11-30	
 2069040	Unboxing the Cryptic Killer	pending	双人解谜	2026-10-06	2026-12-14	
-2069310	RealFlight Evolution	pending	双人对抗	2026-10-06	2026-12-14	
+2069310	RealFlight Evolution	pending	双人对抗	2026-10-06	2026-12-21	
 2073620	Arena Breakout: Infinite	pending	热销游戏、热门新品	2026-10-12	2026-12-14	
-2074800	Richman 11	pending	双人对抗	2026-10-06	2026-12-14	
-2074920	The First Descendant	pending	在线合作	2026-10-12	2026-12-14	
-2076010	UNDER NIGHT IN-BIRTH II Sys:Celes	pending	双人对抗	2026-10-06	2026-12-14	
+2074800	Richman 11	pending	双人对抗	2026-10-06	2026-12-21	
+2074920	The First Descendant	pending	在线合作	2026-10-12	2026-12-21	
+2076010	UNDER NIGHT IN-BIRTH II Sys:Celes	pending	双人对抗	2026-10-06	2026-12-21	
 2085540	Stick It to the Stickman	pending	欢乐游戏	2026-10-06	2026-10-12	
-2087540	Escape from Playtime	pending	双人解谜、轻恐怖合作	2026-10-26	2026-12-14	
-2090210	Threads of Time	pending	热门愿望单	2026-10-06	2026-12-14	
+2087540	Escape from Playtime	pending	双人解谜、轻恐怖合作	2026-10-26	2026-12-21	
+2090210	Threads of Time	pending	热门愿望单	2026-10-06	2026-12-21	
 2098350	Escape Memoirs: Mini Stories	included	人工核验	2026-10-06	2026-10-06	
-2109770	Kingmakers	pending	热门愿望单	2026-10-06	2026-12-14	
-2116120	Incursion Red River	pending	在线合作、热销游戏	2026-11-09	2026-12-14	
+2109770	Kingmakers	pending	热门愿望单	2026-10-06	2026-12-21	
+2116120	Incursion Red River	pending	在线合作、热销游戏	2026-11-09	2026-12-21	
 2119830	MISERY	pending	轻恐怖合作	2026-10-06	2026-12-14	
-2124490	SILENT HILL 2	pending	热销游戏、热门新品	2026-11-30	2026-12-07	
+2124490	SILENT HILL 2	pending	热销游戏、热门新品	2026-11-30	2026-12-21	
 2128940	THE 4 SINS	pending	双人解谜	2026-10-26	2026-11-02	
-2129530	REANIMAL	pending	双人解谜、在线合作、本地合作、轻恐怖合作	2026-10-06	2026-12-14	
+2129530	REANIMAL	pending	双人解谜、在线合作、本地合作、轻恐怖合作	2026-10-06	2026-12-21	
 2132850	Rabbit and Steel	pending	本地合作	2026-10-12	2026-10-12	
 2138710	Sifu	pending	热销游戏、热门新品	2026-10-12	2026-11-16	
-2139460	Once Human	pending	在线合作、热销游戏、热门新品	2026-10-06	2026-12-14	
+2139460	Once Human	pending	在线合作、热销游戏、热门新品	2026-10-06	2026-12-21	
 2140510	Town of Salem 2	pending	双人合作	2026-11-16	2026-11-23	
-2141130	Road Kings	pending	热门愿望单	2026-10-19	2026-12-14	
-2141730	Backrooms: Escape Together	included	双人解谜、轻恐怖合作	2026-10-06	2026-12-14	
-2153350	Brothers: A Tale of Two Sons Remake	pending	双人合作、双人解谜	2026-10-06	2026-12-14	
-2153760	Stronghold 4	pending	热门愿望单	2026-10-06	2026-12-14	
-2157560	Granblue Fantasy Versus: Rising	pending	双人对抗	2026-10-06	2026-12-14	
-2157830	John Carpenter's Toxic Commando	pending	欢乐游戏、轻恐怖合作	2026-10-06	2026-12-14	
+2141130	Road Kings	pending	热门愿望单	2026-10-19	2026-12-21	
+2141730	Backrooms: Escape Together	included	双人解谜、轻恐怖合作	2026-10-06	2026-12-21	
+2153350	Brothers: A Tale of Two Sons Remake	pending	双人合作、双人解谜	2026-10-06	2026-12-21	
+2153760	Stronghold 4	pending	热门愿望单	2026-10-06	2026-12-21	
+2157560	Granblue Fantasy Versus: Rising	pending	双人对抗	2026-10-06	2026-12-21	
+2157830	John Carpenter's Toxic Commando	pending	欢乐游戏、轻恐怖合作	2026-10-06	2026-12-21	
 2161700	Persona 3 Reload	pending	热门新品	2026-10-06	2026-11-23	
-2161710	NO LAW	pending	热门愿望单	2026-10-06	2026-12-14	
-2165810	Streets of Rogue 2	pending	热门愿望单	2026-10-06	2026-12-14	
-2172910	CAPTAIN TSUBASA 2: WORLD FIGHTERS	pending	双人对抗	2026-10-06	2026-12-14	
-2179480	Ardem	pending	热门愿望单	2026-10-06	2026-12-14	
-2183900	Warhammer 40,000: Space Marine 2	pending	双人合作、热销游戏、热门新品	2026-10-06	2026-12-14	
-2185060	Two Point Museum	pending	热销游戏、热门新品	2026-10-12	2026-11-30	
+2161710	NO LAW	pending	热门愿望单	2026-10-06	2026-12-21	
+2165810	Streets of Rogue 2	pending	热门愿望单	2026-10-06	2026-12-21	
+2172910	CAPTAIN TSUBASA 2: WORLD FIGHTERS	pending	双人对抗	2026-10-06	2026-12-21	
+2179480	Ardem	pending	热门愿望单	2026-10-06	2026-12-21	
+2183900	Warhammer 40,000: Space Marine 2	pending	双人合作、热销游戏、热门新品	2026-10-06	2026-12-21	
+2185060	Two Point Museum	pending	热销游戏、热门新品	2026-10-12	2026-12-21	
 2186680	Warhammer 40,000: Rogue Trader	pending	热销游戏、热门新品	2026-12-14	2026-12-14	
-2193490	First Cut: Samurai Duel	pending	双人对抗	2026-10-06	2026-12-14	
+2193490	First Cut: Samurai Duel	pending	双人对抗	2026-10-06	2026-12-21	
 2195120	Go-Go Town!	pending	欢乐游戏	2026-10-06	2026-12-07	
-2208570	Dark Hours	pending	欢乐游戏、轻恐怖合作	2026-10-06	2026-12-14	
-2208810	Jurassic Park: Survival	pending	热门愿望单	2026-10-19	2026-12-14	
-2208920	Assassin's Creed Valhalla	pending	热销游戏、热门新品	2026-12-14	2026-12-14	
-2211170	Unrailed 2: Back on Track	pending	双人合作、本地合作	2026-10-06	2026-12-14	
+2208570	Dark Hours	pending	欢乐游戏、轻恐怖合作	2026-10-06	2026-12-21	
+2208810	Jurassic Park: Survival	pending	热门愿望单	2026-10-19	2026-12-21	
+2208920	Assassin's Creed Valhalla	pending	热销游戏、热门新品	2026-12-14	2026-12-21	
+2211170	Unrailed 2: Back on Track	pending	双人合作、本地合作	2026-10-06	2026-12-21	
 2213300	Might & Magic: Clash of Heroes - Definitive Edition	pending	双人对抗	2026-11-16	2026-11-16	
-2215200	LEGO® Batman™: Legacy of the Dark Knight	pending	本地合作、欢乐游戏	2026-10-06	2026-12-14	
-2215430	Ghost of Tsushima DIRECTOR'S CUT	pending	在线合作、热销游戏、热门新品	2026-10-06	2026-11-30	
-2217000	Rivals of Aether II	pending	双人合作、双人对抗	2026-10-06	2026-12-14	
-2221490	Tom Clancy’s The Division® 2	pending	双人合作、在线合作、热销游戏、热门新品	2026-10-06	2026-12-14	
+2215200	LEGO® Batman™: Legacy of the Dark Knight	pending	本地合作、欢乐游戏	2026-10-06	2026-12-21	
+2215430	Ghost of Tsushima DIRECTOR'S CUT	pending	在线合作、热销游戏、热门新品	2026-10-06	2026-12-21	
+2217000	Rivals of Aether II	pending	双人合作、双人对抗	2026-10-06	2026-12-21	
+2221490	Tom Clancy’s The Division® 2	pending	双人合作、在线合作、热销游戏、热门新品	2026-10-06	2026-12-21	
 2223980	Nomad Drive	pending	热销游戏、热门新品	2026-11-02	2026-11-16	
 2224610	Project Planet - Earth vs Humanity	pending	双人对抗	2026-10-12	2026-10-12	
 2225070	Trackmania	pending	双人对抗	2026-10-12	2026-10-12	
-2231020	Chronicles: Medieval	pending	热门愿望单	2026-10-06	2026-12-14	
+2231020	Chronicles: Medieval	pending	热门愿望单	2026-10-06	2026-12-21	
 2232600	Anomaly Exit	pending	双人解谜	2026-10-06	2026-11-23	
-2235200	Neon Abyss 2	pending	双人合作、在线合作、欢乐游戏、热销游戏	2026-10-06	2026-12-14	
-2235430	Holstin	pending	热门愿望单	2026-10-06	2026-12-14	
+2235200	Neon Abyss 2	pending	双人合作、在线合作、欢乐游戏、热销游戏	2026-10-06	2026-12-21	
+2235430	Holstin	pending	热门愿望单	2026-10-06	2026-12-21	
 2239150	Thronefall	pending	热销游戏	2026-11-16	2026-11-16	
-2239770	Don't Starve Elsewhere	pending	热门愿望单	2026-10-06	2026-12-14	
-2246340	Monster Hunter Wilds	pending	在线合作、热销游戏、热门新品	2026-10-06	2026-12-14	
+2239770	Don't Starve Elsewhere	pending	热门愿望单	2026-10-06	2026-12-21	
+2246340	Monster Hunter Wilds	pending	在线合作、热销游戏、热门新品	2026-10-06	2026-12-21	
 2254990	Permafrost	pending	在线合作、热销游戏、热门愿望单	2026-10-06	2026-10-19	
 2264140	How 2 Escape	pending	双人解谜	2026-10-26	2026-10-26	
-2272360	Warhammer 40,000: Dawn of War IV	pending	热销游戏、热门愿望单、热门新品	2026-10-06	2026-12-14	
+2272360	Warhammer 40,000: Dawn of War IV	pending	热销游戏、热门愿望单、热门新品	2026-10-06	2026-12-21	
 2273430	BlazBlue Entropy Effect	pending	热销游戏	2026-10-06	2026-10-06	
-2288340	ACE COMBAT 8: WINGS OF THEVE	pending	在线合作、热销游戏、热门新品	2026-10-06	2026-12-14	
+2288340	ACE COMBAT 8: WINGS OF THEVE	pending	在线合作、热销游戏、热门新品	2026-10-06	2026-12-21	
 2290000	TerraScape	pending	双人解谜	2026-10-19	2026-11-30	
-2290180	Riders Republic	pending	在线合作、热销游戏、热门新品	2026-10-06	2026-11-30	
-2291060	EARTH DEFENSE FORCE 6	pending	本地合作	2026-10-06	2026-11-23	
-2295170	Emberville	pending	热门愿望单	2026-10-06	2026-12-14	
-2296990	We Were Here Expeditions: The FriendShip	included	人工核验、双人解谜、轻恐怖合作	2026-10-06	2026-12-14	
+2290180	Riders Republic	pending	在线合作、热销游戏、热门新品	2026-10-06	2026-12-21	
+2291060	EARTH DEFENSE FORCE 6	pending	本地合作	2026-10-06	2026-12-21	
+2295170	Emberville	pending	热门愿望单	2026-10-06	2026-12-21	
+2296990	We Were Here Expeditions: The FriendShip	included	人工核验、双人解谜、轻恐怖合作	2026-10-06	2026-12-21	
 2300320	Farming Simulator 25	pending	在线合作	2026-10-06	2026-12-07	
 2305840	Cat Quest III	pending	本地合作	2026-10-19	2026-12-14	
-2307350	Into the Radius 2	pending	双人合作	2026-12-14	2026-12-14	
+2307350	Into the Radius 2	pending	双人合作	2026-12-14	2026-12-21	
 2315040	火炬之光：无限	pending	热销游戏、热门新品	2026-10-12	2026-11-16	
-2315050	We Were Here Tomorrow	pending	双人合作、双人解谜、在线合作	2026-10-19	2026-12-14	
-2318330	Neverway	pending	热门愿望单	2026-10-06	2026-12-14	
+2315050	We Were Here Tomorrow	pending	双人合作、双人解谜、在线合作	2026-10-19	2026-12-21	
+2318330	Neverway	pending	热门愿望单	2026-10-06	2026-12-21	
 2320980	Loftia	pending	在线合作	2026-11-09	2026-11-16	
 2333000	Silver Pines	pending	热销游戏、热门新品	2026-10-12	2026-12-14	
-2336220	Feed the Cups	pending	本地合作、欢乐游戏	2026-10-06	2026-12-14	
-2340970	Railborn	pending	热门愿望单	2026-10-06	2026-12-14	
-2344520	Diablo® IV	pending	在线合作、热销游戏、热门新品	2026-10-06	2026-12-14	
-2350280	Monster Jam™ Showdown	pending	双人对抗	2026-12-14	2026-12-14	
+2336220	Feed the Cups	pending	本地合作、欢乐游戏	2026-10-06	2026-12-21	
+2340970	Railborn	pending	热门愿望单	2026-10-06	2026-12-21	
+2344520	Diablo® IV	pending	在线合作、热销游戏、热门新品	2026-10-06	2026-12-21	
+2350280	Monster Jam™ Showdown	pending	双人对抗	2026-12-14	2026-12-21	
 2357570	Overwatch®	pending	在线合作、热销游戏	2026-10-12	2026-12-14	
-2358720	Black Myth: Wukong	pending	热销游戏、热门新品	2026-10-06	2026-12-14	
+2358720	Black Myth: Wukong	pending	热销游戏、热门新品	2026-10-06	2026-12-21	
 2369390	Far Cry® 6	pending	双人合作、在线合作、热销游戏、热门新品	2026-10-06	2026-11-23	
 2370000	Lumines Arise	pending	双人对抗	2026-10-06	2026-12-07	
 2376260	Mariachi Legends	pending	热门愿望单	2026-11-09	2026-12-07	
 2379740	Wizardry Variants Daphne	pending	热销游戏	2026-10-19	2026-10-19	
-2381520	Unrecord	pending	热门愿望单	2026-10-06	2026-12-14	
+2381520	Unrecord	pending	热门愿望单	2026-10-06	2026-12-21	
 2384580	DYNASTY WARRIORS: ORIGINS	pending	热销游戏、热门新品	2026-11-09	2026-11-16	
 2385530	PGA TOUR 2K25	pending	双人合作	2026-10-12	2026-11-02	
 2390230	The Chef's Shift	pending	热销游戏	2026-10-19	2026-10-19	
-2399830	ARK: Survival Ascended	pending	热销游戏、热门新品	2026-10-06	2026-12-14	
+2399830	ARK: Survival Ascended	pending	热销游戏、热门新品	2026-10-06	2026-12-21	
 2400430	Capcom Fighting Collection 2	pending	双人合作	2026-11-23	2026-11-23	
-2406770	Bodycam	pending	双人合作、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-14	
-2418520	Farm Together 2	pending	双人合作	2026-10-06	2026-12-14	
+2406770	Bodycam	pending	双人合作、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-21	
+2418520	Farm Together 2	pending	双人合作	2026-10-06	2026-12-21	
 2420110	Horizon Forbidden West™ Complete Edition	pending	热销游戏	2026-11-23	2026-11-23	
 2423300	School Labyrinth	pending	轻恐怖合作	2026-10-06	2026-10-06	
-2437170	SMITE 2	pending	双人合作	2026-10-06	2026-12-14	
-2437390	Enginefall	pending	热门愿望单	2026-10-06	2026-12-14	
-2439280	Clockwork Revolution	pending	热门愿望单	2026-10-06	2026-12-14	
+2437170	SMITE 2	pending	双人合作	2026-10-06	2026-12-21	
+2437390	Enginefall	pending	热门愿望单	2026-10-06	2026-12-21	
+2439280	Clockwork Revolution	pending	热门愿望单	2026-10-06	2026-12-21	
 2444750	Shape of Dreams	pending	在线合作	2026-10-06	2026-12-07	
-2445690	Lost Castle 2	pending	双人合作、在线合作、本地合作、欢乐游戏	2026-10-06	2026-12-14	
+2445690	Lost Castle 2	pending	双人合作、在线合作、本地合作、欢乐游戏	2026-10-06	2026-12-21	
 2448570	Road Rash™: 30th Anniversary Edition	pending	热销游戏	2026-11-09	2026-11-09	
-2454980	Drakantos	pending	热门愿望单	2026-10-06	2026-12-14	
-2475460	SOS OPS!	pending	双人解谜、在线合作、欢乐游戏	2026-10-06	2026-12-14	
-2477010	Ticket to Ride®	pending	双人对抗	2026-10-06	2026-12-14	
+2454980	Drakantos	pending	热门愿望单	2026-10-06	2026-12-21	
+2475460	SOS OPS!	pending	双人解谜、在线合作、欢乐游戏	2026-10-06	2026-12-21	
+2477010	Ticket to Ride®	pending	双人对抗	2026-10-06	2026-12-21	
 2479810	Gray Zone Warfare	pending	在线合作、热销游戏	2026-10-06	2026-11-02	
-2483190	Forza Horizon 6	pending	在线合作、欢乐游戏、热销游戏、热门新品	2026-10-06	2026-12-14	
-2486820	Sonic Racing: CrossWorlds	pending	双人对抗、本地合作	2026-10-06	2026-12-14	
-2492040	FATAL FURY: City of the Wolves	pending	欢乐游戏	2026-11-09	2026-12-14	
+2483190	Forza Horizon 6	pending	在线合作、欢乐游戏、热销游戏、热门新品	2026-10-06	2026-12-21	
+2486820	Sonic Racing: CrossWorlds	pending	双人对抗、本地合作	2026-10-06	2026-12-21	
+2492040	FATAL FURY: City of the Wolves	pending	欢乐游戏	2026-11-09	2026-12-21	
 2506480	Clue/Cluedo	pending	双人对抗	2026-10-19	2026-11-02	
-2507950	Delta Force	pending	在线合作、热销游戏、热门新品	2026-10-06	2026-12-14	
-2523720	Gears of War: Reloaded	pending	双人对抗、本地合作	2026-10-06	2026-12-14	
-2523740	DreamWorks Shrek 2 Remastered	pending	双人合作	2026-11-09	2026-12-14	
-2523770	The Lord of the Rings: War in the North™ - Legacy Edition	pending	本地合作	2026-10-06	2026-12-14	
+2507950	Delta Force	pending	在线合作、热销游戏、热门新品	2026-10-06	2026-12-21	
+2523720	Gears of War: Reloaded	pending	双人对抗、本地合作	2026-10-06	2026-12-21	
+2523740	DreamWorks Shrek 2 Remastered	pending	双人合作	2026-11-09	2026-12-21	
+2523770	The Lord of the Rings: War in the North™ - Legacy Edition	pending	本地合作	2026-10-06	2026-12-21	
 2527500	MiSide	pending	热销游戏	2026-11-02	2026-11-02	
-2530980	Tales of Graces f Remastered	pending	双人对抗	2026-10-06	2026-12-14	
+2530980	Tales of Graces f Remastered	pending	双人对抗	2026-10-06	2026-12-21	
 2531310	The Last of Us™ Part II Remastered	pending	热销游戏、热门新品	2026-10-06	2026-11-30	
 2537590	Microsoft Flight Simulator 2024	pending	热销游戏	2026-10-12	2026-10-19	
-2543180	POPUCOM	pending	双人解谜、本地合作	2026-10-06	2026-12-14	
-2543830	Way of the Hunter 2	pending	双人合作	2026-10-06	2026-12-14	
-2560240	Biped 2	pending	双人合作、双人解谜、本地合作、欢乐游戏	2026-10-06	2026-12-14	
-2564910	CRYO	pending	轻恐怖合作	2026-12-14	2026-12-14	
-2567870	Chained Together	included	人工核验、双人合作、在线合作、欢乐游戏、热销游戏、热门新品	2026-10-06	2026-12-14	
-2569760	The Mound: Omen of Cthulhu	pending	轻恐怖合作	2026-10-06	2026-11-30	
-2581370	Monster Energy Supercross 25 - The Official Video Game	pending	双人对抗	2026-11-09	2026-12-14	
-2581700	MotoGP™24	pending	双人对抗	2026-10-06	2026-12-14	
-2582960	NAKWON: LAST PARADISE	pending	热门愿望单	2026-10-06	2026-12-14	
-2590240	METRO 2039	pending	热门愿望单	2026-10-06	2026-12-14	
-2591310	Pure Badminton	pending	双人对抗、本地合作	2026-10-06	2026-12-14	
-2605790	Deep Rock Galactic: Rogue Core	pending	轻恐怖合作	2026-11-16	2026-12-14	
-2610770	Dust Front RTS	pending	热门愿望单	2026-10-06	2026-12-14	
-2622000	Astral Party	pending	欢乐游戏、热销游戏	2026-10-06	2026-12-14	
-2622380	ELDEN RING NIGHTREIGN	pending	在线合作	2026-10-06	2026-12-14	
+2543180	POPUCOM	pending	双人解谜、本地合作	2026-10-06	2026-12-21	
+2543830	Way of the Hunter 2	pending	双人合作	2026-10-06	2026-12-21	
+2560240	Biped 2	pending	双人合作、双人解谜、本地合作、欢乐游戏	2026-10-06	2026-12-21	
+2564910	CRYO	pending	轻恐怖合作	2026-12-14	2026-12-21	
+2567870	Chained Together	included	人工核验、双人合作、在线合作、欢乐游戏、热销游戏、热门新品	2026-10-06	2026-12-21	
+2569760	The Mound: Omen of Cthulhu	pending	轻恐怖合作	2026-10-06	2026-12-21	
+2581370	Monster Energy Supercross 25 - The Official Video Game	pending	双人对抗	2026-11-09	2026-12-21	
+2581700	MotoGP™24	pending	双人对抗	2026-10-06	2026-12-21	
+2582960	NAKWON: LAST PARADISE	pending	热门愿望单	2026-10-06	2026-12-21	
+2590240	METRO 2039	pending	热门愿望单	2026-10-06	2026-12-21	
+2591310	Pure Badminton	pending	双人对抗、本地合作	2026-10-06	2026-12-21	
+2605790	Deep Rock Galactic: Rogue Core	pending	轻恐怖合作	2026-11-16	2026-12-21	
+2610770	Dust Front RTS	pending	热门愿望单	2026-10-06	2026-12-21	
+2622000	Astral Party	pending	欢乐游戏、热销游戏	2026-10-06	2026-12-21	
+2622380	ELDEN RING NIGHTREIGN	pending	在线合作	2026-10-06	2026-12-21	
 2625420	Drive Beyond Horizons	pending	轻恐怖合作	2026-10-06	2026-11-23	
 2627260	NINJA GAIDEN 4	pending	热销游戏、热门新品	2026-11-23	2026-11-23	
 2638080	Annihilated	pending	热销游戏、热门新品	2026-11-16	2026-11-16	
 2638890	Onimusha: Way of the Sword	pending	热销游戏、热门新品	2026-10-06	2026-12-07	
-2644470	PICO PARK 2	included	双人合作、双人解谜、本地合作、欢乐游戏、轻恐怖合作	2026-10-06	2026-12-14	
+2644470	PICO PARK 2	included	双人合作、双人解谜、本地合作、欢乐游戏、轻恐怖合作	2026-10-06	2026-12-21	
 2646460	Soulmask	pending	轻恐怖合作	2026-10-19	2026-10-19	
-2649560	Persona 6	pending	热门愿望单	2026-10-06	2026-12-14	
-2651280	Marvel's Spider-Man 2	pending	双人合作、热销游戏、热门新品	2026-10-06	2026-12-07	
+2649560	Persona 6	pending	热门愿望单	2026-10-06	2026-12-21	
+2651280	Marvel's Spider-Man 2	pending	双人合作、热销游戏、热门新品	2026-10-06	2026-12-21	
 2658510	Animal Shelter 2	pending	双人合作	2026-12-14	2026-12-14	
-2661300	Grounded 2	pending	双人合作、在线合作、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-14	
+2661300	Grounded 2	pending	双人合作、在线合作、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-21	
 2668510	Red Dead Redemption	pending	热门新品	2026-12-14	2026-12-14	
 2686630	Voyagers of Nera	pending	热销游戏	2026-12-14	2026-12-14	
-2688950	Planet Coaster 2	pending	在线合作、欢乐游戏	2026-10-06	2026-12-14	
-2689120	Gladio Mori	pending	双人对抗	2026-10-06	2026-12-14	
-2692660	Car Mechanic Simulator 2026	pending	热门愿望单	2026-10-06	2026-12-14	
+2688950	Planet Coaster 2	pending	在线合作、欢乐游戏	2026-10-06	2026-12-21	
+2689120	Gladio Mori	pending	双人对抗	2026-10-06	2026-12-21	
+2692660	Car Mechanic Simulator 2026	pending	热门愿望单	2026-10-06	2026-12-21	
 2692990	DON'T SCREAM TOGETHER	pending	轻恐怖合作	2026-10-06	2026-12-07	
 2695940	PANICORE	pending	轻恐怖合作	2026-10-06	2026-11-09	
 2698940	The Crew Motorfest	pending	在线合作	2026-11-16	2026-11-23	
-2708450	Oh Deer	pending	轻恐怖合作	2026-10-19	2026-12-14	
-2715540	STAR WARS: Knights of the Old Republic Remake™	pending	热门愿望单	2026-12-14	2026-12-14	
-2719590	Light No Fire	pending	热门愿望单	2026-10-06	2026-12-14	
-2724650	The Bustling World	pending	热门愿望单	2026-10-06	2026-12-14	
-2732960	Command & Conquer™ Generals Zero Hour	pending	双人对抗	2026-10-06	2026-12-14	
-2737070	Crime Simulator	pending	在线合作、欢乐游戏	2026-10-06	2026-12-14	
-2744880	Climber Animals: Together	pending	在线合作、欢乐游戏	2026-10-06	2026-12-14	
-2753970	MARVEL Cosmic Invasion	pending	本地合作	2026-11-16	2026-11-23	
-2761670	Sinister Night 2	pending	双人合作、轻恐怖合作	2026-10-19	2026-12-14	
-2767030	Marvel Rivals	pending	在线合作、热销游戏、热门新品	2026-10-06	2026-12-14	
-2769570	Fable	pending	热门愿望单	2026-10-06	2026-12-14	
-2787320	Revenge of the Savage Planet	pending	双人解谜	2026-10-06	2026-11-30	
-2794590	Scam Line	pending	双人解谜、欢乐游戏、轻恐怖合作	2026-10-06	2026-12-14	
+2708450	Oh Deer	pending	轻恐怖合作	2026-10-19	2026-12-21	
+2715540	STAR WARS: Knights of the Old Republic Remake™	pending	热门愿望单	2026-12-14	2026-12-21	
+2719590	Light No Fire	pending	热门愿望单	2026-10-06	2026-12-21	
+2724650	The Bustling World	pending	热门愿望单	2026-10-06	2026-12-21	
+2732960	Command & Conquer™ Generals Zero Hour	pending	双人对抗	2026-10-06	2026-12-21	
+2737070	Crime Simulator	pending	在线合作、欢乐游戏	2026-10-06	2026-12-21	
+2744880	Climber Animals: Together	pending	在线合作、欢乐游戏	2026-10-06	2026-12-21	
+2753970	MARVEL Cosmic Invasion	pending	本地合作	2026-11-16	2026-12-21	
+2761670	Sinister Night 2	pending	双人合作、轻恐怖合作	2026-10-19	2026-12-21	
+2767030	Marvel Rivals	pending	在线合作、热销游戏、热门新品	2026-10-06	2026-12-21	
+2769570	Fable	pending	热门愿望单	2026-10-06	2026-12-21	
+2787320	Revenge of the Savage Planet	pending	双人解谜	2026-10-06	2026-12-21	
+2794590	Scam Line	pending	双人解谜、欢乐游戏、轻恐怖合作	2026-10-06	2026-12-21	
 2796010	Party Club	pending	本地合作	2026-10-19	2026-10-19	
 2800370	30 Days on Ship	pending	热门愿望单	2026-10-06	2026-12-07	
-2807960	Battlefield™ 6	pending	热销游戏、热门新品	2026-10-06	2026-12-07	
+2807960	Battlefield™ 6	pending	热销游戏、热门新品	2026-10-06	2026-12-21	
 2811100	The Mosquito Gang	pending	双人对抗	2026-10-06	2026-11-09	
-2814860	Vindictus: Defying Fate	pending	热门愿望单	2026-10-06	2026-12-14	
-2820700	A Gentlemen's Dispute	pending	双人对抗	2026-10-06	2026-12-14	
+2814860	Vindictus: Defying Fate	pending	热门愿望单	2026-10-06	2026-12-21	
+2820700	A Gentlemen's Dispute	pending	双人对抗	2026-10-06	2026-12-21	
 2821390	HOT WHEELS™ Infinite Rush	pending	双人对抗	2026-10-06	2026-11-09	
 2828710	Valor Mortis	pending	热门愿望单	2026-10-06	2026-10-12	
 2835570	Buckshot Roulette	pending	热销游戏、热门新品	2026-12-07	2026-12-14	
-2838950	Game of Thrones: War for Westeros	pending	热门愿望单	2026-10-06	2026-12-14	
-2840470	SimplePlanes 2	pending	双人合作	2026-10-06	2026-12-14	
-2849080	Kingdom Rush 5: Alliance TD	pending	欢乐游戏	2026-10-12	2026-12-14	
-2849490	Outward 2	pending	双人合作、热门愿望单	2026-10-06	2026-12-14	
+2838950	Game of Thrones: War for Westeros	pending	热门愿望单	2026-10-06	2026-12-21	
+2840470	SimplePlanes 2	pending	双人合作	2026-10-06	2026-12-21	
+2849080	Kingdom Rush 5: Alliance TD	pending	欢乐游戏	2026-10-12	2026-12-21	
+2849490	Outward 2	pending	双人合作、热门愿望单	2026-10-06	2026-12-21	
 2855590	Knight's Path	pending	热门愿望单	2026-10-12	2026-12-07	
-2861080	Haunted Paws	pending	热门愿望单	2026-10-06	2026-12-14	
-2868840	Slay the Spire 2	pending	双人合作、热销游戏、热门新品	2026-10-06	2026-12-14	
-2870790	Dumpster Gang	pending	在线合作、欢乐游戏、热销游戏、热门新品	2026-12-07	2026-12-14	
+2861080	Haunted Paws	pending	热门愿望单	2026-10-06	2026-12-21	
+2868840	Slay the Spire 2	pending	双人合作、热销游戏、热门新品	2026-10-06	2026-12-21	
+2870790	Dumpster Gang	pending	在线合作、欢乐游戏、热销游戏、热门新品	2026-12-07	2026-12-21	
 2871520	Deep Dish Dungeon	pending	欢乐游戏、热门愿望单	2026-10-06	2026-12-07	
-2873440	Chrono Odyssey	pending	热门愿望单	2026-10-06	2026-12-14	
+2873440	Chrono Odyssey	pending	热门愿望单	2026-10-06	2026-12-21	
 2878960	WWE 2K25	pending	双人对抗	2026-10-12	2026-12-14	
 2878980	NBA 2K25	pending	双人合作、双人对抗、本地合作	2026-10-06	2026-10-19	
-2879840	Escape Simulator 2	included	双人合作、双人解谜、在线合作	2026-10-06	2026-12-14	
-2881650	Content Warning	included	欢乐游戏、轻恐怖合作	2026-10-06	2026-12-14	
-2887580	Active Matter	pending	在线合作、轻恐怖合作	2026-10-06	2026-12-14	
+2879840	Escape Simulator 2	included	双人合作、双人解谜、在线合作	2026-10-06	2026-12-21	
+2881650	Content Warning	included	欢乐游戏、轻恐怖合作	2026-10-06	2026-12-21	
+2887580	Active Matter	pending	在线合作、轻恐怖合作	2026-10-06	2026-12-21	
 2904000	The Spell Brigade	pending	在线合作、热销游戏	2026-12-07	2026-12-14	
 2904040	Cheap Car Repair	pending	欢乐游戏	2026-11-09	2026-11-09	
 2909400	FINAL FANTASY VII REBIRTH	pending	热销游戏、热门新品	2026-11-23	2026-11-30	
 2918500	Cozy Island	pending	欢乐游戏	2026-10-06	2026-11-09	
-2923350	Ultimate Sheep Raccoon	pending	双人对抗	2026-11-09	2026-12-14	
-2924520	ONTOS	pending	热门愿望单	2026-10-06	2026-12-14	
-2928600	Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2	pending	双人对抗	2026-10-06	2026-12-14	
+2923350	Ultimate Sheep Raccoon	pending	双人对抗	2026-11-09	2026-12-21	
+2924520	ONTOS	pending	热门愿望单	2026-10-06	2026-12-21	
+2928600	Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2	pending	双人对抗	2026-10-06	2026-12-21	
 2929250	over the hill	pending	在线合作、热销游戏、热门愿望单、热门新品	2026-10-06	2026-12-07	
 2933080	Crime Boss: Rockay City	pending	欢乐游戏	2026-11-23	2026-11-30	
-2947440	SILENT HILL f	pending	热销游戏、热门新品	2026-11-30	2026-12-07	
-2950340	LEGO® Harry Potter™ Collection	pending	双人解谜、本地合作	2026-10-06	2026-12-14	
-2956040	PVKK: Planetenverteidigungskanonenkommandant	pending	热门愿望单	2026-10-06	2026-12-14	
-2963950	Persona 4 Revival	pending	热门愿望单	2026-10-06	2026-12-14	
-2968420	PowerWash Simulator 2	pending	双人合作、本地合作、欢乐游戏	2026-10-06	2026-12-14	
+2947440	SILENT HILL f	pending	热销游戏、热门新品	2026-11-30	2026-12-21	
+2950340	LEGO® Harry Potter™ Collection	pending	双人解谜、本地合作	2026-10-06	2026-12-21	
+2956040	PVKK: Planetenverteidigungskanonenkommandant	pending	热门愿望单	2026-10-06	2026-12-21	
+2963950	Persona 4 Revival	pending	热门愿望单	2026-10-06	2026-12-21	
+2968420	PowerWash Simulator 2	pending	双人合作、本地合作、欢乐游戏	2026-10-06	2026-12-21	
 2988120	Never Be Alone	pending	双人合作	2026-10-26	2026-11-02	
 2996040	Teenage Mutant Ninja Turtles: Splintered Fate	pending	本地合作	2026-10-12	2026-11-23	
-3003460	Bang Bang Barrage	pending	本地合作	2026-10-06	2026-12-14	
-3008130	Dying Light: The Beast	pending	双人合作、热门新品、轻恐怖合作	2026-10-06	2026-12-14	
-3010850	Gears of War: E-Day	pending	双人合作、双人对抗、在线合作、本地合作、热销游戏、热门愿望单、热门新品、轻恐怖合作	2026-10-06	2026-12-14	
-3016620	Alkahest	pending	热门愿望单	2026-10-06	2026-12-14	
+3003460	Bang Bang Barrage	pending	本地合作	2026-10-06	2026-12-21	
+3008130	Dying Light: The Beast	pending	双人合作、热门新品、轻恐怖合作	2026-10-06	2026-12-21	
+3010850	Gears of War: E-Day	pending	双人合作、双人对抗、在线合作、本地合作、热销游戏、热门愿望单、热门新品、轻恐怖合作	2026-10-06	2026-12-21	
+3016620	Alkahest	pending	热门愿望单	2026-10-06	2026-12-21	
 3024130	PAO PAO	pending	在线合作、热销游戏、热门新品	2026-11-02	2026-11-23	
-3026450	Deadly Days: Roadtrip	pending	本地合作	2026-10-26	2026-12-14	
+3026450	Deadly Days: Roadtrip	pending	本地合作	2026-10-26	2026-12-21	
 3028330	Battlefield™ REDSEC	pending	热销游戏	2026-10-12	2026-11-30	
-3030560	Sloppy Forgeries	pending	双人对抗	2026-11-16	2026-12-14	
+3030560	Sloppy Forgeries	pending	双人对抗	2026-11-16	2026-12-21	
 3048060	Trivia Murder Party 3	pending	双人对抗、双人解谜	2026-10-12	2026-11-30	
 3052450	Morimens	pending	热销游戏	2026-11-30	2026-11-30	
-3059520	F1® 25	pending	双人合作、在线合作、热销游戏、热门新品	2026-10-06	2026-12-14	
-3065800	Marathon	pending	在线合作	2026-12-14	2026-12-14	
+3059520	F1® 25	pending	双人合作、在线合作、热销游戏、热门新品	2026-10-06	2026-12-21	
+3065800	Marathon	pending	在线合作	2026-12-14	2026-12-21	
 3072120	Backrooms Lost Runners	pending	双人解谜	2026-10-12	2026-10-12	
-3073940	God Save Birmingham	pending	热门愿望单	2026-10-06	2026-12-14	
+3073940	God Save Birmingham	pending	热门愿望单	2026-10-06	2026-12-21	
 3077020	DOKAPON! Sword of Fury	pending	双人对抗	2026-11-02	2026-11-02	
-3077390	MotoGP™25	pending	双人对抗	2026-10-06	2026-12-14	
-3078150	Hawthorn	pending	热门愿望单	2026-10-06	2026-12-14	
+3077390	MotoGP™25	pending	双人对抗	2026-10-06	2026-12-21	
+3078150	Hawthorn	pending	热门愿望单	2026-10-06	2026-12-21	
 3093020	Circle Empires 2	pending	双人合作	2026-11-30	2026-12-07	
-3097560	Liar's Bar	pending	双人解谜、在线合作、欢乐游戏、轻恐怖合作	2026-10-06	2026-12-14	
+3097560	Liar's Bar	pending	双人解谜、在线合作、欢乐游戏、轻恐怖合作	2026-10-06	2026-12-21	
 3106270	HELLCARD II	pending	双人合作	2026-10-26	2026-11-02	
-3112260	Virtua Fighter 5 R.E.V.O. World Stage	pending	双人对抗	2026-10-06	2026-12-07	
-3115530	Gaelic Football Laochra	pending	双人对抗	2026-12-14	2026-12-14	
+3112260	Virtua Fighter 5 R.E.V.O. World Stage	pending	双人对抗	2026-10-06	2026-12-21	
+3115530	Gaelic Football Laochra	pending	双人对抗	2026-12-14	2026-12-21	
 3119720	Barro 2024	pending	双人对抗	2026-10-06	2026-11-16	
-3121110	Zort	pending	欢乐游戏、轻恐怖合作	2026-10-06	2026-12-14	
+3121110	Zort	pending	欢乐游戏、轻恐怖合作	2026-10-06	2026-12-21	
 3124540	Far Far West	pending	在线合作	2026-10-26	2026-11-02	
 3126410	Expedition: Into Darkness	pending	热门愿望单	2026-11-30	2026-12-14	
 3127230	PBA Pro Bowling 2026	pending	双人对抗	2026-11-09	2026-11-16	
 3156770	Witchfire	pending	热销游戏	2026-12-14	2026-12-14	
 3159330	Assassin’s Creed Shadows	pending	热销游戏、热门新品	2026-11-02	2026-12-14	
-3161310	Hela: of Mice & Magic	pending	双人解谜、在线合作、本地合作、热销游戏、热门愿望单、热门新品	2026-10-06	2026-12-14	
-3164330	Infinity Nikki	pending	双人解谜	2026-10-06	2026-12-14	
+3161310	Hela: of Mice & Magic	pending	双人解谜、在线合作、本地合作、热销游戏、热门愿望单、热门新品	2026-10-06	2026-12-21	
+3164330	Infinity Nikki	pending	双人解谜	2026-10-06	2026-12-21	
 3167020	Escape From Duckov	pending	热销游戏	2026-10-19	2026-10-19	
 3174070	Texas Hold'em Poker: Pokerist	pending	在线合作	2026-10-19	2026-11-09	
 3176060	Emissary Zero	pending	双人解谜	2026-10-06	2026-12-14	
 3193680	Out of Hand: Deluxe	pending	双人对抗	2026-10-06	2026-11-23	
 3199470	Knuckle Jet	pending	双人对抗	2026-10-06	2026-11-16	
 3218230	ArcheAge Chronicles	pending	热销游戏、热门愿望单	2026-10-06	2026-11-09	
-3219030	Planet Zoo 2	pending	欢乐游戏、热销游戏、热门愿望单、热门新品	2026-10-06	2026-12-14	
-3230430	Atomic Heart: The CUBE	pending	热门愿望单	2026-12-14	2026-12-14	
-3230960	EXODUS	pending	热门愿望单	2026-10-06	2026-12-14	
-3240220	Grand Theft Auto V Enhanced	pending	欢乐游戏、热销游戏、热门新品	2026-10-06	2026-12-14	
-3241660	R.E.P.O.	included	在线合作、欢乐游戏、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-14	
-3242750	Level Devil	pending	双人对抗	2026-10-06	2026-12-14	
-3255110	Grave Seasons	pending	热门愿望单	2026-10-06	2026-12-14	
+3219030	Planet Zoo 2	pending	欢乐游戏、热销游戏、热门愿望单、热门新品	2026-10-06	2026-12-21	
+3230430	Atomic Heart: The CUBE	pending	热门愿望单	2026-12-14	2026-12-21	
+3230960	EXODUS	pending	热门愿望单	2026-10-06	2026-12-21	
+3240220	Grand Theft Auto V Enhanced	pending	欢乐游戏、热销游戏、热门新品	2026-10-06	2026-12-21	
+3241660	R.E.P.O.	included	在线合作、欢乐游戏、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-21	
+3242750	Level Devil	pending	双人对抗	2026-10-06	2026-12-21	
+3255110	Grave Seasons	pending	热门愿望单	2026-10-06	2026-12-21	
 3259780	FINAL FANTASY RESONANCE	pending	热销游戏、热门愿望单、热门新品	2026-10-06	2026-12-07	
-3274580	Anno 117: Pax Romana	pending	在线合作、热销游戏	2026-11-09	2026-11-16	
+3260750	Stage Fright	pending	热门愿望单	2026-12-21	2026-12-21	
+3274580	Anno 117: Pax Romana	pending	在线合作、热销游戏	2026-11-09	2026-12-21	
 3280350	DEATH STRANDING 2: ON THE BEACH	pending	热销游戏、热门新品	2026-11-23	2026-11-30	
-3281420	Paradise	pending	热门愿望单	2026-10-06	2026-12-14	
-3283240	THE LIFT: Supernatural Handyman Simulator	pending	热门愿望单	2026-10-06	2026-12-14	
+3281420	Paradise	pending	热门愿望单	2026-10-06	2026-12-21	
+3283240	THE LIFT: Supernatural Handyman Simulator	pending	热门愿望单	2026-10-06	2026-12-21	
 3285880	MONOMOON	pending	热销游戏	2026-11-16	2026-11-16	
-3292470	Tides of Annihilation	pending	热门愿望单	2026-10-06	2026-12-14	
+3292470	Tides of Annihilation	pending	热门愿望单	2026-10-06	2026-12-21	
 3293260	Waterpark Simulator	pending	欢乐游戏	2026-10-06	2026-12-14	
 3293830	千灯巷 Thousand Lantern Lane	pending	热销游戏	2026-10-26	2026-10-26	
-3296060	Escape Academy 2: Back 2 School	pending	本地合作	2026-11-09	2026-12-14	
-3305190	One More Plate!	pending	双人对抗	2026-11-16	2026-12-14	
-3314580	Trash Day	pending	双人解谜、欢乐游戏	2026-10-19	2026-12-14	
-3321460	Crimson Desert Enhanced	pending	热销游戏、热门新品	2026-10-06	2026-12-14	
-3337850	KYORA	pending	热门愿望单	2026-10-06	2026-12-14	
-3347910	Rat Game	pending	在线合作、热销游戏、热门新品、轻恐怖合作	2026-11-09	2026-12-14	
+3296060	Escape Academy 2: Back 2 School	pending	本地合作	2026-11-09	2026-12-21	
+3305190	One More Plate!	pending	双人对抗	2026-11-16	2026-12-21	
+3314580	Trash Day	pending	双人解谜、欢乐游戏	2026-10-19	2026-12-21	
+3321460	Crimson Desert Enhanced	pending	热销游戏、热门新品	2026-10-06	2026-12-21	
+3337850	KYORA	pending	热门愿望单	2026-10-06	2026-12-21	
+3347910	Rat Game	pending	在线合作、热销游戏、热门新品、轻恐怖合作	2026-11-09	2026-12-21	
 3357650	PRAGMATA	pending	热销游戏、热门新品	2026-10-26	2026-12-14	
-3364070	The Jackbox Party Pack 11	pending	双人对抗	2026-10-06	2026-12-14	
-3371050	Zeverland	pending	热门愿望单	2026-10-06	2026-12-14	
-3376250	Nine-Ball Roulette	pending	轻恐怖合作	2026-10-06	2026-12-14	
-3385670	World of Goo 2	pending	双人解谜	2026-10-12	2026-12-14	
+3364070	The Jackbox Party Pack 11	pending	双人对抗	2026-10-06	2026-12-21	
+3371050	Zeverland	pending	热门愿望单	2026-10-06	2026-12-21	
+3376250	Nine-Ball Roulette	pending	轻恐怖合作	2026-10-06	2026-12-21	
+3385670	World of Goo 2	pending	双人合作、双人解谜	2026-10-12	2026-12-21	
 3400930	Guilty as Sock!	pending	欢乐游戏	2026-10-06	2026-10-19	
-3405690	EA SPORTS FC™ 26	pending	双人对抗、在线合作、本地合作	2026-10-06	2026-12-14	
+3405690	EA SPORTS FC™ 26	pending	双人对抗、在线合作、本地合作	2026-10-06	2026-12-21	
 3407390	ENDLESS Legend™ 2	pending	双人合作	2026-10-06	2026-12-14	
 3417410	Storebound	pending	双人解谜	2026-10-06	2026-11-02	
 3419430	Bongo Cat	pending	欢乐游戏	2026-11-02	2026-12-14	
@@ -841,244 +846,252 @@ id	name	status	sources	firstSeen	lastSeen	reason
 3448650	Aliens: Fireteam Elite 2	pending	双人合作、轻恐怖合作	2026-10-06	2026-12-14	
 3452720	Realm of Taiwu	pending	在线合作、热销游戏	2026-10-19	2026-10-19	
 3453910	Happy's Humble Burger Cult	pending	轻恐怖合作	2026-10-06	2026-11-16	
-3456930	Pure Pool Pro	pending	双人对抗	2026-11-16	2026-11-23	
+3456930	Pure Pool Pro	pending	双人对抗	2026-11-16	2026-12-21	
 3456950	Pixel Gun 2	pending	双人合作	2026-11-30	2026-11-30	
-3468650	Cricket 26 - The Official Game of the Ashes	pending	双人对抗	2026-12-14	2026-12-14	
+3468650	Cricket 26 - The Official Game of the Ashes	pending	双人对抗	2026-12-14	2026-12-21	
 3470550	We, Junk Artists	pending	欢乐游戏	2026-10-06	2026-10-12	
 3472040	NBA 2K26	pending	双人合作、双人对抗、本地合作	2026-10-06	2026-11-16	
-3483510	The Adventures of Elliot: The Millennium Tales	pending	本地合作	2026-10-06	2026-11-30	
-3489700	Stellar Blade™	pending	热销游戏、热门新品	2026-10-06	2026-11-30	
+3483510	The Adventures of Elliot: The Millennium Tales	pending	本地合作	2026-10-06	2026-12-21	
+3489700	Stellar Blade™	pending	热销游戏、热门新品	2026-10-06	2026-12-21	
 3493540	Transport Fever 3	pending	热销游戏、热门新品	2026-10-12	2026-10-26	
 3498670	Drink the Ocean	pending	热销游戏	2026-12-14	2026-12-14	
-3499790	Ashes of the Singularity II	pending	双人合作	2026-11-09	2026-12-14	
+3499790	Ashes of the Singularity II	pending	双人合作	2026-11-09	2026-12-21	
 3504700	4Wheel Challenge	pending	欢乐游戏	2026-11-09	2026-11-09	
-3513600	Scarlet Idol	pending	双人解谜、本地合作、轻恐怖合作	2026-10-06	2026-12-14	
-3517740	Frostrail	pending	热门愿望单	2026-10-06	2026-12-14	
-3527290	PEAK	included	在线合作、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-14	
+3513600	Scarlet Idol	pending	双人解谜、本地合作、轻恐怖合作	2026-10-06	2026-12-21	
+3517740	Frostrail	pending	热门愿望单	2026-10-06	2026-12-21	
+3527290	PEAK	included	在线合作、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-21	
 3530820	Puzzling Places - 3D Jigsaw Sim	pending	双人解谜	2026-12-07	2026-12-07	
-3558670	Tomb Raider: Legacy of Atlantis	pending	热门愿望单	2026-10-06	2026-12-14	
+3558670	Tomb Raider: Legacy of Atlantis	pending	热门愿望单	2026-10-06	2026-12-21	
 3565090	Goobies 2	pending	双人合作	2026-11-30	2026-12-07	
-3569420	Chained Beasts	pending	在线合作、本地合作、欢乐游戏、热销游戏、热门新品	2026-10-19	2026-12-14	
+3569420	Chained Beasts	pending	在线合作、本地合作、欢乐游戏、热销游戏、热门新品	2026-10-19	2026-12-21	
 3569500	Card Shop Simulator Multiplayer	pending	欢乐游戏	2026-10-06	2026-10-12	
 3582250	Farm to Table	pending	热销游戏	2026-10-19	2026-10-19	
-3595230	Call of Duty®: Modern Warfare® II	pending	双人合作、在线合作	2026-10-06	2026-12-14	
-3595270	Call of Duty®: Modern Warfare® III	pending	双人合作、在线合作、热销游戏、热门新品	2026-10-06	2026-12-14	
+3595230	Call of Duty®: Modern Warfare® II	pending	双人合作、在线合作	2026-10-06	2026-12-21	
+3595270	Call of Duty®: Modern Warfare® III	pending	双人合作、在线合作、热销游戏、热门新品	2026-10-06	2026-12-21	
 3609080	StarSavior	pending	热销游戏	2026-11-16	2026-11-16	
 3629430	DREADMOOR	pending	热门愿望单	2026-10-12	2026-11-09	
-3642910	Wyldheart	pending	热门愿望单	2026-10-12	2026-12-14	
-3645890	GONE Fishing	pending	轻恐怖合作	2026-10-12	2026-12-14	
-3654560	Plants vs. Zombies™: Replanted	pending	双人对抗、本地合作、欢乐游戏	2026-10-06	2026-12-14	
+3642910	Wyldheart	pending	热门愿望单	2026-10-12	2026-12-21	
+3645890	GONE Fishing	pending	轻恐怖合作	2026-10-12	2026-12-21	
+3654560	Plants vs. Zombies™: Replanted	pending	双人对抗、本地合作、欢乐游戏	2026-10-06	2026-12-21	
 3659090	Jelly Bubble	pending	双人对抗	2026-10-06	2026-10-06	
-3664010	Drift Legends 2	pending	双人合作	2026-11-16	2026-12-14	
-3669200	Guildrun	pending	热门愿望单	2026-10-19	2026-12-14	
+3664010	Drift Legends 2	pending	双人合作	2026-11-16	2026-12-21	
+3669200	Guildrun	pending	热门愿望单	2026-10-19	2026-12-21	
 3669620	Warhammer Survivors	pending	热门愿望单	2026-10-19	2026-11-09	
 3669870	CONTROL Resonant	pending	热销游戏、热门新品	2026-10-06	2026-11-23	
 3681610	DRAGON QUEST MONSTERS: The Withered World	pending	热门新品	2026-12-07	2026-12-07	
-3683770	Boba Cafe Simulator	pending	欢乐游戏	2026-10-06	2026-11-30	
+3683770	Boba Cafe Simulator	pending	欢乐游戏	2026-10-06	2026-12-21	
 3706810	Electoral Carnage	pending	双人对抗	2026-10-19	2026-10-26	
-3710600	Warhammer 40,000: Dark Heresy	pending	热门愿望单	2026-10-06	2026-12-14	
+3710600	Warhammer 40,000: Dark Heresy	pending	热门愿望单	2026-10-06	2026-12-21	
 3711050	BeaterCore	pending	双人对抗	2026-10-12	2026-11-02	
-3714800	Warlock: Dungeons & Dragons	pending	热门愿望单	2026-10-06	2026-12-14	
-3722330	Shift At Midnight	pending	双人合作、在线合作、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-14	
-3727390	The Expanse: Osiris Reborn	pending	热门愿望单	2026-10-06	2026-12-14	
-3744430	Together: Moon Escape	pending	双人解谜	2026-10-06	2026-12-14	
-3751230	Danganronpa 2x2	pending	热销游戏、热门愿望单	2026-12-07	2026-12-14	
+3714800	Warlock: Dungeons & Dragons	pending	热门愿望单	2026-10-06	2026-12-21	
+3717330	Yakuza Kiwami	pending	热销游戏	2026-12-21	2026-12-21	
+3717340	Yakuza Kiwami 2	pending	热销游戏	2026-12-21	2026-12-21	
+3722330	Shift At Midnight	pending	双人合作、在线合作、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-21	
+3727390	The Expanse: Osiris Reborn	pending	热门愿望单	2026-10-06	2026-12-21	
+3744430	Together: Moon Escape	pending	双人解谜	2026-10-06	2026-12-21	
+3751230	Danganronpa 2x2	pending	热销游戏、热门愿望单	2026-12-07	2026-12-21	
 3751950	Assassin's Creed Black Flag Resynced	pending	热销游戏、热门新品	2026-11-02	2026-12-14	
-3756010	SUPER BOMBERMAN COLLECTION	pending	双人对抗、本地合作	2026-10-06	2026-12-14	
+3756010	SUPER BOMBERMAN COLLECTION	pending	双人对抗、本地合作	2026-10-06	2026-12-21	
 3758950	Death at Fleming Manor	pending	热销游戏	2026-11-09	2026-11-09	
-3764200	Resident Evil Requiem	pending	热销游戏、热门新品	2026-10-06	2026-12-14	
-3768760	007 First Light	pending	热销游戏、热门新品	2026-10-06	2026-12-14	
-3777060	Gold Miner:Classic Edition	pending	本地合作、欢乐游戏	2026-10-12	2026-12-14	
-3788800	Atomic Heart 2	pending	热门愿望单	2026-10-06	2026-12-14	
-3797790	Abyssal Lapidary	pending	热销游戏、热门新品	2026-12-14	2026-12-14	
-3808690	Pathogenic	pending	本地合作	2026-10-06	2026-12-14	
+3764200	Resident Evil Requiem	pending	热销游戏、热门新品	2026-10-06	2026-12-21	
+3768760	007 First Light	pending	热销游戏、热门新品	2026-10-06	2026-12-21	
+3777060	Gold Miner:Classic Edition	pending	本地合作、欢乐游戏	2026-10-12	2026-12-21	
+3788800	Atomic Heart 2	pending	热门愿望单	2026-10-06	2026-12-21	
+3797790	Abyssal Lapidary	pending	热销游戏、热门新品	2026-12-14	2026-12-21	
+3808690	Pathogenic	pending	本地合作	2026-10-06	2026-12-21	
 3816120	Re2 I Rise Alone	pending	热销游戏、热门新品	2026-11-16	2026-11-23	
 3826290	组长！怨念请查收！	pending	热销游戏	2026-11-09	2026-11-09	
-3834090	YAPYAP	pending	欢乐游戏、轻恐怖合作	2026-10-06	2026-12-14	
+3834090	YAPYAP	pending	欢乐游戏、轻恐怖合作	2026-10-06	2026-12-21	
 3841510	DYNASTY WARRIORS 3: Complete Edition Remastered	pending	热门新品	2026-10-06	2026-10-12	
-3844970	Burglin' Gnomes	pending	欢乐游戏、轻恐怖合作	2026-10-06	2026-12-14	
+3844970	Burglin' Gnomes	pending	欢乐游戏、轻恐怖合作	2026-10-06	2026-12-21	
 3845070	Dupery: A Game of Solo Deduction	pending	热销游戏	2026-10-19	2026-10-19	
-3864580	P.O.N.	pending	热门愿望单	2026-10-06	2026-12-14	
-3875050	MotoGP™26	pending	双人对抗	2026-10-06	2026-12-14	
-3883570	Invokyr	pending	在线合作、热销游戏、热门新品、轻恐怖合作	2026-10-12	2026-12-14	
-3892270	Gamble With Your Friends	pending	双人合作、在线合作、热销游戏、热门新品	2026-10-06	2026-12-14	
+3864580	P.O.N.	pending	热门愿望单	2026-10-06	2026-12-21	
+3875050	MotoGP™26	pending	双人对抗	2026-10-06	2026-12-21	
+3883570	Invokyr	pending	在线合作、热销游戏、热门新品、轻恐怖合作	2026-10-12	2026-12-21	
+3892270	Gamble With Your Friends	pending	双人合作、在线合作、热销游戏、热门新品	2026-10-06	2026-12-21	
 3904850	Approximately Up	pending	双人解谜	2026-10-06	2026-11-16	
 3905010	ONE PIECE: Grand Gourmet	pending	热销游戏	2026-10-26	2026-10-26	
-3905450	WheelMates	pending	双人解谜、本地合作	2026-10-06	2026-12-14	
+3905450	WheelMates	pending	双人解谜、本地合作	2026-10-06	2026-12-21	
 3908940	Inferno Protocol	pending	双人解谜	2026-10-06	2026-11-02	
 3919430	Urbexophobia	pending	双人解谜	2026-11-02	2026-11-02	
-3932890	Escape from Tarkov	pending	在线合作、热销游戏、热门新品	2026-10-06	2026-12-14	
-3940610	EA SPORTS™ Madden NFL 27	pending	双人对抗、本地合作	2026-10-06	2026-12-14	
-3949040	RV There Yet?	pending	在线合作、欢乐游戏、热门新品	2026-10-06	2026-12-14	
-3976770	Stranded Deep 2	pending	双人合作	2026-11-16	2026-11-16	
-3978820	Rules of Engagement: The Grey State	pending	热门愿望单	2026-10-06	2026-12-14	
-3983810	The Spike Cross	pending	双人对抗	2026-10-06	2026-12-14	
-4001890	How to Fish	pending	在线合作、热销游戏、热门新品	2026-10-06	2026-12-14	
+3932890	Escape from Tarkov	pending	在线合作、热销游戏、热门新品	2026-10-06	2026-12-21	
+3940610	EA SPORTS™ Madden NFL 27	pending	双人对抗、本地合作	2026-10-06	2026-12-21	
+3949040	RV There Yet?	pending	在线合作、欢乐游戏、热门新品	2026-10-06	2026-12-21	
+3976770	Stranded Deep 2	pending	双人合作	2026-11-16	2026-12-21	
+3978820	Rules of Engagement: The Grey State	pending	热门愿望单	2026-10-06	2026-12-21	
+3983810	The Spike Cross	pending	双人对抗	2026-10-06	2026-12-21	
+4001890	How to Fish	pending	在线合作、热销游戏、热门新品	2026-10-06	2026-12-21	
 4004820	FreeStyle Football 2	pending	在线合作	2026-12-07	2026-12-14	
 4005220	Deep Blue Sushi	pending	欢乐游戏	2026-10-06	2026-12-07	
-4019220	Dressmaker	pending	热销游戏、热门新品	2026-10-06	2026-12-07	
-4024600	Pyramidion	pending	双人解谜	2026-10-12	2026-12-14	
-4029400	BioShock	pending	热门愿望单	2026-12-14	2026-12-14	
-4031890	Palworld: Palfarm	pending	热门愿望单	2026-10-06	2026-12-14	
-4032350	EA SPORTS™ College Football 27	pending	双人对抗、本地合作	2026-10-06	2026-12-14	
+4019220	Dressmaker	pending	热销游戏、热门新品	2026-10-06	2026-12-21	
+4024600	Pyramidion	pending	双人解谜	2026-10-12	2026-12-21	
+4029400	BioShock	pending	热门愿望单	2026-12-14	2026-12-21	
+4031890	Palworld: Palfarm	pending	热门愿望单	2026-10-06	2026-12-21	
+4032350	EA SPORTS™ College Football 27	pending	双人对抗、本地合作	2026-10-06	2026-12-21	
 4049180	Disney/Pixar Toy Story 3 Complete Edition	pending	双人合作、本地合作	2026-10-12	2026-11-23	
 4069520	Super Battle Golf	pending	欢乐游戏	2026-10-06	2026-11-09	
 4074010	Dig, Dig, Die	pending	轻恐怖合作	2026-10-06	2026-10-06	
 4077740	PUBG: Black Budget	pending	热门愿望单	2026-10-06	2026-11-16	
 4078430	STAR WARS: Galactic Racer™	pending	热门新品	2026-10-12	2026-10-12	
-4080220	EA SPORTS FC™ 27	pending	双人对抗、在线合作、本地合作、热销游戏、热门新品	2026-10-06	2026-12-14	
+4080220	EA SPORTS FC™ 27	pending	双人对抗、在线合作、本地合作、热销游戏、热门新品	2026-10-06	2026-12-21	
 4082750	Log Riders	pending	本地合作	2026-10-12	2026-12-14	
-4084710	Rayman Legends Retold	pending	本地合作	2026-11-30	2026-12-14	
+4084710	Rayman Legends Retold	pending	本地合作	2026-11-30	2026-12-21	
 4090360	Forest Escape: Last Train	pending	轻恐怖合作	2026-10-06	2026-12-14	
-4095380	Soulframe	pending	热门愿望单	2026-10-06	2026-12-14	
-4096830	S.O.N.A.R. - Submarine Operators Not Actually Ready	pending	在线合作、欢乐游戏、热销游戏	2026-11-02	2026-12-14	
-4108000	Machine Party	pending	双人合作、在线合作、欢乐游戏、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-14	
-4115450	Phantom Blade Zero	pending	热销游戏、热门愿望单、热门新品	2026-10-06	2026-12-14	
-4121170	Fears to Fathom® - Scratch Creek	pending	轻恐怖合作	2026-10-06	2026-12-14	
+4095380	Soulframe	pending	热门愿望单	2026-10-06	2026-12-21	
+4096830	S.O.N.A.R. - Submarine Operators Not Actually Ready	pending	在线合作、欢乐游戏、热销游戏	2026-11-02	2026-12-21	
+4108000	Machine Party	pending	双人合作、在线合作、欢乐游戏、热销游戏、热门新品、轻恐怖合作	2026-10-06	2026-12-21	
+4115450	Phantom Blade Zero	pending	热销游戏、热门愿望单、热门新品	2026-10-06	2026-12-21	
+4121170	Fears to Fathom® - Scratch Creek	pending	轻恐怖合作	2026-10-06	2026-12-21	
 4126040	Aniimo	pending	在线合作	2026-10-06	2026-12-14	
 4131730	VHOLUME	pending	本地合作	2026-10-06	2026-11-16	
 4132330	Pizza House Simulator🍕	pending	欢乐游戏	2026-10-06	2026-11-23	
 4144680	DEAD OR ALIVE 6 Last Round	pending	双人对抗	2026-10-12	2026-11-30	
-4150720	Drunken Goddess Reflux	pending	热销游戏、热门愿望单、热门新品	2026-10-06	2026-12-14	
+4150720	Drunken Goddess Reflux	pending	热销游戏、热门愿望单、热门新品	2026-10-06	2026-12-21	
 4158610	TFC2: The Fertile Crescent 2 - Collapse of The Bronze Age	pending	双人合作	2026-11-16	2026-11-16	
 4159680	Barfender: CO-OP Bar Simulator	pending	欢乐游戏	2026-10-19	2026-10-26	
-4164310	这是谐音梗	pending	双人解谜、欢乐游戏	2026-10-06	2026-12-14	
+4164310	这是谐音梗	pending	双人解谜、欢乐游戏	2026-10-06	2026-12-21	
 4164790	Survival Log	pending	热销游戏、热门新品	2026-10-06	2026-11-09	
 4165690	House in a Meadow VR	pending	热销游戏	2026-10-12	2026-10-26	
 4168190	Crimson Banner: War of Liberation	pending	热销游戏	2026-12-07	2026-12-07	
-4172450	The Hidden Ones	pending	双人解谜、轻恐怖合作	2026-10-26	2026-12-14	
+4172450	The Hidden Ones	pending	双人解谜、轻恐怖合作	2026-10-26	2026-12-21	
 4183130	WE'RE ALL IN!	pending	在线合作	2026-12-07	2026-12-14	
 4187140	Don't Panic! It is Just Turbulence	pending	双人解谜	2026-10-06	2026-12-14	
-4199910	Total War: WARHAMMER 40,000	pending	热门愿望单	2026-10-06	2026-12-14	
+4199910	Total War: WARHAMMER 40,000	pending	热门愿望单	2026-10-06	2026-12-21	
 4200440	Nightmare Drive	pending	轻恐怖合作	2026-10-06	2026-12-07	
 4209920	World Apart	pending	热销游戏、热门新品	2026-11-16	2026-11-23	
 4218620	Double Dealers	pending	欢乐游戏	2026-10-19	2026-12-14	
 4225980	Trails in the Sky 2nd Chapter	pending	热门新品	2026-10-12	2026-10-19	
-4228810	Fourteen Years of Flames	pending	热门愿望单	2026-10-06	2026-12-14	
-4231510	The Simpsons™: Hit & Run	pending	热门愿望单	2026-12-14	2026-12-14	
+4228810	Fourteen Years of Flames	pending	热门愿望单	2026-10-06	2026-12-21	
+4231510	The Simpsons™: Hit & Run	pending	热门愿望单	2026-12-14	2026-12-21	
 4231820	Castlevania: Belmont's Curse	pending	热销游戏、热门愿望单、热门新品	2026-10-06	2026-10-19	
-4244040	Sector 13: Haunted Woods	pending	双人解谜	2026-11-09	2026-12-14	
+4244040	Sector 13: Haunted Woods	pending	双人解谜	2026-11-09	2026-12-21	
 4244510	Pratfall	pending	欢乐游戏	2026-10-06	2026-12-14	
-4252340	CPM 2	pending	双人合作	2026-10-06	2026-12-14	
+4252340	CPM 2	pending	双人合作	2026-10-06	2026-12-21	
 4253570	Reshine	pending	热销游戏	2026-11-30	2026-11-30	
-4258290	We Are So Cooked	pending	热门愿望单	2026-10-06	2026-12-14	
+4258290	We Are So Cooked	pending	热门愿望单	2026-10-06	2026-12-21	
 4259190	Kingdom Rush 6: Genesis TD	pending	热销游戏、热门新品	2026-10-06	2026-11-23	
-4260840	STRANGER THAN HEAVEN	pending	热门愿望单	2026-10-06	2026-12-14	
-4262460	ROB RUN	pending	在线合作、热销游戏	2026-11-16	2026-12-14	
+4260840	STRANGER THAN HEAVEN	pending	热门愿望单	2026-10-06	2026-12-21	
+4262460	ROB RUN	pending	在线合作、热销游戏	2026-11-16	2026-12-21	
 4267800	Bandit Simulator TD	pending	热销游戏	2026-10-12	2026-10-12	
 4268470	Rosalie	pending	欢乐游戏	2026-10-26	2026-11-23	
-4282500	hololive Dreams	pending	双人解谜	2026-10-06	2026-12-14	
+4282500	hololive Dreams	pending	双人解谜	2026-10-06	2026-12-21	
 4282780	Duelist: Idle Expedition	pending	热销游戏	2026-10-12	2026-10-12	
 4285690	Airport Security Sucks!	pending	欢乐游戏	2026-10-06	2026-11-16	
 4293910	XenoFeels	pending	热门愿望单	2026-10-26	2026-12-14	
-4304060	SONIC PICO PARK	pending	双人解谜、本地合作	2026-11-16	2026-12-14	
+4304060	SONIC PICO PARK	pending	双人解谜、本地合作	2026-11-16	2026-12-21	
 4306070	Catch Meow If You Can	pending	双人解谜	2026-11-02	2026-11-23	
-4312190	CRACK	pending	在线合作、欢乐游戏、轻恐怖合作	2026-11-02	2026-12-14	
+4312190	CRACK	pending	在线合作、欢乐游戏、轻恐怖合作	2026-11-02	2026-12-21	
 4317790	Last Pirates: Die Together	pending	轻恐怖合作	2026-10-06	2026-10-19	
 4323380	This Game Costs 200 Dollars	pending	热销游戏	2026-10-12	2026-10-12	
-4348910	Probably Stolen - Cyberpunk Shopkeeper Sim	pending	热销游戏、热门愿望单、热门新品	2026-10-26	2026-12-14	
-4354570	FINAL FANTASY VII REVELATION	pending	热销游戏、热门愿望单	2026-10-06	2026-12-14	
-4356430	NBA 2K27	pending	双人合作、双人对抗、在线合作、本地合作、热销游戏、热门新品	2026-10-06	2026-12-14	
-4369620	Last Harbor	pending	热门愿望单	2026-11-02	2026-12-14	
-4370210	Split Brain Samsara	pending	双人解谜	2026-11-30	2026-12-14	
-4377440	It Takes Another Two	pending	双人合作	2026-12-14	2026-12-14	
-4380490	Cat Mail Co.	pending	双人解谜	2026-10-06	2026-12-14	
+4348910	Probably Stolen - Cyberpunk Shopkeeper Sim	pending	热销游戏、热门愿望单、热门新品	2026-10-26	2026-12-21	
+4354570	FINAL FANTASY VII REVELATION	pending	热销游戏、热门愿望单	2026-10-06	2026-12-21	
+4356430	NBA 2K27	pending	双人合作、双人对抗、在线合作、本地合作、热销游戏、热门新品	2026-10-06	2026-12-21	
+4369620	Last Harbor	pending	热门愿望单	2026-11-02	2026-12-21	
+4370210	Split Brain Samsara	pending	双人解谜	2026-11-30	2026-12-21	
+4377440	It Takes Another Two	pending	双人合作、热门愿望单	2026-12-14	2026-12-21	
+4380490	Cat Mail Co.	pending	双人解谜	2026-10-06	2026-12-21	
 4384550	Call of Duty®: Black Ops 6	pending	在线合作、热销游戏	2026-11-23	2026-11-30	
 4401160	Fireboy & Watergirl and Friends	pending	双人解谜	2026-10-06	2026-10-12	
 4412320	Dumb Ways to Build	pending	欢乐游戏	2026-10-06	2026-12-14	
-4413290	The Poker Saint	pending	欢乐游戏、轻恐怖合作	2026-12-14	2026-12-14	
+4413290	The Poker Saint	pending	欢乐游戏、轻恐怖合作	2026-12-14	2026-12-21	
+4413800	ARMORED CORE PRISONER'S VIGIL	pending	热门愿望单	2026-12-21	2026-12-21	
 4416380	Terminus: Zombie Survivors 2	pending	双人合作	2026-11-30	2026-12-07	
-4420660	ZONE L.O.S.T.	pending	轻恐怖合作	2026-11-09	2026-12-14	
+4420660	ZONE L.O.S.T.	pending	轻恐怖合作	2026-11-09	2026-12-21	
 4423270	Takeover 2	pending	本地合作	2026-11-16	2026-11-23	
-4435490	Call of Duty®: Modern Warfare® 4	pending	在线合作、热销游戏、热门愿望单、热门新品	2026-10-06	2026-12-14	
+4435490	Call of Duty®: Modern Warfare® 4	pending	在线合作、热销游戏、热门愿望单、热门新品	2026-10-06	2026-12-21	
 4459590	Slotbound	pending	热销游戏、热门新品	2026-11-16	2026-12-14	
 4461870	Reason and Rhyme	pending	双人解谜	2026-10-19	2026-11-23	
-4507990	Wo Long 2: Wings of Ember	pending	双人合作	2026-10-12	2026-12-14	
+4507990	Wo Long 2: Wings of Ember	pending	双人合作	2026-10-12	2026-12-21	
 4509300	Prinny Party: Going Overboard!	pending	双人对抗	2026-12-07	2026-12-07	
 4517460	Total Football Online	pending	在线合作、热销游戏	2026-10-26	2026-11-16	
 4521650	Farm & Feast	pending	热销游戏	2026-11-16	2026-11-16	
+4522670	PBA Pro Bowling 2027	pending	双人对抗	2026-12-21	2026-12-21	
 4528660	Dino Epoch: Fantasy Tale	pending	双人解谜	2026-12-14	2026-12-14	
-4530370	Football Manager 27	pending	热销游戏、热门新品	2026-11-02	2026-12-14	
+4530370	Football Manager 27	pending	热销游戏、热门新品	2026-11-02	2026-12-21	
 4532140	HUSHED	pending	轻恐怖合作	2026-10-06	2026-10-19	
 4532500	Atelier Karia: The Night Kingdom & the Guide of Memories	pending	热销游戏	2026-11-09	2026-11-09	
-4534960	Dear Passengers	pending	双人合作、热门愿望单	2026-10-06	2026-12-14	
-4560660	Eslabong	pending	本地合作	2026-10-06	2026-12-14	
-4570720	DragonSword : Awakening	pending	在线合作	2026-10-06	2026-11-16	
+4534960	Dear Passengers	pending	双人合作、热门愿望单	2026-10-06	2026-12-21	
+4560660	Eslabong	pending	本地合作	2026-10-06	2026-12-21	
+4570720	DragonSword : Awakening	pending	在线合作	2026-10-06	2026-12-21	
 4576490	Casualties: Unknown	pending	热销游戏、热门新品	2026-11-16	2026-11-16	
-4614080	Cartel Pilots Wanted	pending	热门愿望单	2026-10-06	2026-12-14	
-4635290	Grave Mistakes	pending	欢乐游戏、轻恐怖合作	2026-11-30	2026-12-14	
+4614080	Cartel Pilots Wanted	pending	热门愿望单	2026-10-06	2026-12-21	
+4635290	Grave Mistakes	pending	欢乐游戏、轻恐怖合作	2026-11-30	2026-12-21	
 4653530	Red Rising	pending	双人对抗	2026-12-14	2026-12-14	
-4656000	BOMBANANA!	pending	双人合作、双人解谜、在线合作、欢乐游戏、热销游戏、热门新品	2026-10-06	2026-12-14	
-4661070	HANDS OVER	pending	欢乐游戏、轻恐怖合作	2026-11-16	2026-12-14	
+4656000	BOMBANANA!	pending	双人合作、双人解谜、在线合作、欢乐游戏、热销游戏、热门新品	2026-10-06	2026-12-21	
+4661070	HANDS OVER	pending	欢乐游戏、轻恐怖合作	2026-11-16	2026-12-21	
 4676660	Return to Campus II: Billionaire Heir Goes to School	pending	双人合作	2026-12-07	2026-12-07	
 4704000	Shark Mart	pending	欢乐游戏	2026-11-30	2026-12-07	
-4704690	MECCHA CHAMELEON	pending	双人合作、在线合作、欢乐游戏、热门新品	2026-10-06	2026-12-14	
-4715160	Finals Week ✍🏻	pending	在线合作、欢乐游戏、热销游戏	2026-11-02	2026-12-14	
-4743930	Guild Wars 3™	pending	热门愿望单	2026-10-06	2026-12-14	
-4767480	Lords of the Fallen II	pending	双人合作、热门愿望单	2026-10-06	2026-12-14	
+4704690	MECCHA CHAMELEON	pending	双人合作、在线合作、欢乐游戏、热门新品	2026-10-06	2026-12-21	
+4715160	Finals Week ✍🏻	pending	在线合作、欢乐游戏、热销游戏	2026-11-02	2026-12-21	
+4743930	Guild Wars 3™	pending	热门愿望单	2026-10-06	2026-12-21	
+4767480	Lords of the Fallen II	pending	双人合作、热门愿望单	2026-10-06	2026-12-21	
 4773970	Legend of the Dragon King	pending	热销游戏	2026-12-07	2026-12-07	
 4796830	WE ARE SO DEAD	pending	轻恐怖合作	2026-10-06	2026-10-12	
-4815320	Gold Miner: Party Rush	pending	双人对抗、在线合作、本地合作、欢乐游戏、热销游戏	2026-11-23	2026-12-14	
+4815320	Gold Miner: Party Rush	pending	双人对抗、在线合作、本地合作、欢乐游戏、热销游戏	2026-11-23	2026-12-21	
 4817620	One Way Tickets	pending	热销游戏、热门新品	2026-10-26	2026-10-26	
 4824220	Meltdown Crew	pending	欢乐游戏	2026-12-14	2026-12-14	
-4824610	Resident Evil Veronica	pending	热门愿望单	2026-10-06	2026-12-14	
+4824610	Resident Evil Veronica	pending	热门愿望单	2026-10-06	2026-12-21	
 4829780	Frontier Tale	pending	热销游戏	2026-11-16	2026-11-16	
+4830110	Did You See That?	pending	双人解谜	2026-12-21	2026-12-21	
 4843910	The Walking Trade 2	pending	双人合作	2026-10-19	2026-10-19	
-4891550	Fat Chance	pending	双人解谜、欢乐游戏、轻恐怖合作	2026-11-09	2026-12-14	
-4915700	Ebbtide	pending	热门愿望单	2026-11-16	2026-12-14	
+4891550	Fat Chance	pending	双人解谜、欢乐游戏、轻恐怖合作	2026-11-09	2026-12-21	
+4915700	Ebbtide	pending	热门愿望单	2026-11-16	2026-12-21	
 4917440	MOGGED: Looksmaxx or Die	pending	欢乐游戏、轻恐怖合作	2026-10-06	2026-11-30	
-4921760	Heroes Of Might And Magic III	pending	双人对抗、本地合作	2026-10-06	2026-12-14	
+4921760	Heroes Of Might And Magic III	pending	双人对抗、本地合作	2026-10-06	2026-12-21	
 4922070	No Such Person	pending	热销游戏	2026-12-07	2026-12-07	
 4927490	Cleaning Up The Puzzle Gallery	pending	双人解谜	2026-10-06	2026-11-23	
-4933500	Me and You	pending	双人解谜、本地合作	2026-11-30	2026-12-14	
-4954910	Scam With Your Friends	pending	在线合作	2026-11-23	2026-12-14	
+4929280	Act Normal	pending	欢乐游戏	2026-12-21	2026-12-21	
+4933500	Me and You	pending	双人解谜、本地合作	2026-11-30	2026-12-21	
+4954910	Scam With Your Friends	pending	在线合作	2026-11-23	2026-12-21	
 4962010	Mall: Tidy Up Together	pending	双人解谜	2026-10-06	2026-10-19	
 4968640	Japanese Ramen Simulator	pending	在线合作	2026-10-12	2026-10-26	
-4981570	Wand & Order: Tidy up the magic shop!	pending	双人解谜	2026-10-06	2026-12-14	
-4986890	Old Market Restored	pending	双人解谜	2026-10-06	2026-12-14	
+4981570	Wand & Order: Tidy up the magic shop!	pending	双人解谜	2026-10-06	2026-12-21	
+4986890	Old Market Restored	pending	双人解谜	2026-10-06	2026-12-21	
 4992070	Sort Them Ducks	pending	双人解谜	2026-10-26	2026-10-26	
 5019920	Tasty Chef	pending	在线合作、欢乐游戏	2026-10-06	2026-11-30	
-5037200	just volleyball	pending	双人合作、本地合作、欢乐游戏	2026-11-02	2026-12-14	
-5041530	Put Your Toys Away Together!	pending	双人解谜、本地合作	2026-11-02	2026-12-14	
+5037200	just volleyball	pending	双人合作、本地合作、欢乐游戏	2026-11-02	2026-12-21	
+5041530	Put Your Toys Away Together!	pending	双人解谜、本地合作	2026-11-02	2026-12-21	
 5052710	lucky me	pending	热销游戏	2026-11-30	2026-11-30	
-5053820	Mimic Party	pending	在线合作、欢乐游戏	2026-10-06	2026-12-14	
+5053820	Mimic Party	pending	在线合作、欢乐游戏	2026-10-06	2026-12-21	
 5066010	Here Comes the Horde	pending	热销游戏	2026-11-23	2026-11-23	
-5072600	Family Time	pending	热门愿望单	2026-10-06	2026-12-14	
+5072600	Family Time	pending	热门愿望单	2026-10-06	2026-12-21	
 5084260	Fireboy & Watergirl 1: The Forest Temple	pending	双人解谜	2026-10-06	2026-11-23	
 5085370	Fireboy & Watergirl 2: The Light Temple	pending	双人解谜	2026-10-06	2026-10-26	
 5085500	Fireboy & Watergirl 3: The Ice Temple	pending	双人解谜	2026-10-06	2026-10-12	
 5085510	Fireboy & Watergirl 4: The Crystal Temple	pending	双人解谜	2026-10-06	2026-10-12	
 5085740	Needle In A Haystack	pending	欢乐游戏	2026-10-12	2026-11-16	
 5088440	Rip It! Card Collector	pending	热销游戏	2026-11-02	2026-11-02	
-5094930	Armory Keeper	pending	双人解谜	2026-11-16	2026-12-14	
-5117550	Fart Together	pending	本地合作、欢乐游戏	2026-12-14	2026-12-14	
+5094930	Armory Keeper	pending	双人解谜	2026-11-16	2026-12-21	
+5099290	Dub Night Live	pending	欢乐游戏	2026-12-21	2026-12-21	
+5117550	Fart Together	pending	本地合作、欢乐游戏	2026-12-14	2026-12-21	
 5118500	Safari-TV	pending	欢乐游戏	2026-11-16	2026-11-23	
 5120650	Paver: Tidy Up Together	pending	双人解谜	2026-10-06	2026-11-30	
-5130480	Sort The Capybaras	pending	双人解谜	2026-11-16	2026-12-14	
-5135870	胡来！文字麻将	pending	欢乐游戏	2026-12-07	2026-12-14	
+5130480	Sort The Capybaras	pending	双人解谜	2026-11-16	2026-12-21	
+5135870	胡来！文字麻将	pending	欢乐游戏	2026-12-07	2026-12-21	
 5155360	Hood Warfare 2	pending	欢乐游戏	2026-10-19	2026-10-26	
-5175310	Worst Class Ever	pending	双人合作、在线合作、欢乐游戏、热销游戏、热门新品	2026-11-02	2026-12-14	
+5175310	Worst Class Ever	pending	双人合作、在线合作、欢乐游戏、热销游戏、热门新品	2026-11-02	2026-12-21	
 5195600	QuestAway	pending	热销游戏	2026-10-26	2026-10-26	
-5228920	Brick by Brick: Tidy Up the Small Town!	pending	双人解谜	2026-10-19	2026-12-14	
+5228920	Brick by Brick: Tidy Up the Small Town!	pending	双人解谜	2026-10-19	2026-12-21	
 5245810	ForgeTax	pending	热销游戏、热门新品	2026-10-06	2026-11-30	
-5246700	Defilade	pending	热门愿望单	2026-12-07	2026-12-14	
+5246700	Defilade	pending	热销游戏、热门愿望单、热门新品	2026-12-07	2026-12-21	
 5266240	Potato Please	pending	热销游戏、热门新品	2026-11-09	2026-11-16	
 5275590	Dirt Town	pending	热销游戏、热门新品	2026-12-14	2026-12-14	
 5279840	SCRAPSCRAP	pending	热销游戏	2026-12-07	2026-12-07	
-5283340	Plague Inc: The Board Game	pending	双人对抗	2026-11-09	2026-12-14	
+5283340	Plague Inc: The Board Game	pending	双人对抗	2026-11-09	2026-12-21	
 5303060	Dear Passengers: Airline Chaos	pending	欢乐游戏	2026-12-14	2026-12-14	
 5335510	Moon Sweepers	pending	热销游戏、热门新品	2026-10-26	2026-12-07	
 5362020	Left! Left! LEFT!	pending	双人合作	2026-10-12	2026-11-09	
-5374710	Purrfect Together: Two Cozy Cats	pending	双人合作	2026-12-14	2026-12-14	
-5378110	One More Lawn	pending	欢乐游戏	2026-11-30	2026-12-14	
-5413320	Silver Service: Tidy Up the Grand Buffet	pending	双人解谜	2026-11-23	2026-12-14	
+5374710	Purrfect Together: Two Cozy Cats	pending	双人合作	2026-12-14	2026-12-21	
+5378110	One More Lawn	pending	欢乐游戏	2026-11-30	2026-12-21	
+5413320	Silver Service: Tidy Up the Grand Buffet	pending	双人解谜	2026-11-23	2026-12-21	
 5455340	Punch The Walls	pending	热销游戏	2026-11-09	2026-11-09	
-5458210	How They Built the Pyramids	pending	在线合作、欢乐游戏、热销游戏	2026-11-16	2026-12-14	
-5460910	Mayday Airways	pending	在线合作、欢乐游戏、热销游戏	2026-12-07	2026-12-14	
+5458210	How They Built the Pyramids	pending	在线合作、欢乐游戏、热销游戏	2026-11-16	2026-12-21	
+5460910	Mayday Airways	pending	在线合作、欢乐游戏、热销游戏	2026-12-07	2026-12-21	
 5467120	GEARSMITH	pending	热销游戏	2026-12-14	2026-12-14	
 5472080	SHRED A BILLION	pending	在线合作、热销游戏、热门新品	2026-11-30	2026-12-14	
-5527800	No Asteroids	pending	在线合作、欢乐游戏、热销游戏、热门新品	2026-11-30	2026-12-14	
+5527800	No Asteroids	pending	在线合作、欢乐游戏、热销游戏、热门新品	2026-11-30	2026-12-21	
 5571410	SEND MORE MEN	pending	欢乐游戏	2026-12-14	2026-12-14	
-5575420	Put Out The Sun	pending	在线合作、欢乐游戏、热销游戏	2026-12-07	2026-12-14	
-5589670	Stuck On Me	pending	欢乐游戏、热销游戏、热门新品	2026-12-14	2026-12-14	
-5660540	The Witcher 4	pending	热门愿望单	2026-12-14	2026-12-14	
+5575420	Put Out The Sun	pending	在线合作、欢乐游戏、热销游戏	2026-12-07	2026-12-21	
+5589670	Stuck On Me	pending	欢乐游戏、热销游戏、热门新品	2026-12-14	2026-12-21	
+5610820	Street League Football	pending	双人对抗	2026-12-21	2026-12-21	
+5660540	The Witcher 4	pending	热门愿望单	2026-12-14	2026-12-21	

@@ -1,12 +1,12 @@
 {
-  "scannedAt": "2026-12-14",
+  "scannedAt": "2026-12-21",
   "pages": 2,
   "entrances": [
     {
       "key": "two-player",
       "name": "双人合作",
       "url": "https://store.steampowered.com/search/results/?query=&start=0&count=50&category1=998&infinite=1&cc=cn&l=english&tags=1685&term=two",
-      "total": 7647,
+      "total": 7905,
       "sampled": 98,
       "status": "ok"
     },
@@ -14,7 +14,7 @@
       "key": "online",
       "name": "在线合作",
       "url": "https://store.steampowered.com/search/results/?query=&start=0&count=50&category1=998&infinite=1&cc=cn&l=english&tags=3843",
-      "total": 12987,
+      "total": 13488,
       "sampled": 100,
       "status": "ok"
     },
@@ -22,7 +22,7 @@
       "key": "local",
       "name": "本地合作",
       "url": "https://store.steampowered.com/search/results/?query=&start=0&count=50&category1=998&infinite=1&cc=cn&l=english&tags=3841",
-      "total": 5715,
+      "total": 5819,
       "sampled": 100,
       "status": "ok"
     },
@@ -30,7 +30,7 @@
       "key": "puzzle",
       "name": "双人解谜",
       "url": "https://store.steampowered.com/search/results/?query=&start=0&count=50&category1=998&infinite=1&cc=cn&l=english&tags=1685%2C1664",
-      "total": 1751,
+      "total": 1782,
       "sampled": 100,
       "status": "ok"
     },
@@ -38,7 +38,7 @@
       "key": "versus",
       "name": "双人对抗",
       "url": "https://store.steampowered.com/search/results/?query=&start=0&count=50&category1=998&infinite=1&cc=cn&l=english&tags=1775%2C7368",
-      "total": 3764,
+      "total": 3845,
       "sampled": 100,
       "status": "ok"
     },
@@ -46,7 +46,7 @@
       "key": "party",
       "name": "欢乐游戏",
       "url": "https://store.steampowered.com/search/results/?query=&start=0&count=50&category1=998&infinite=1&cc=cn&l=english&tags=3859%2C4136",
-      "total": 6338,
+      "total": 6563,
       "sampled": 100,
       "status": "ok"
     },
@@ -54,7 +54,7 @@
       "key": "horror",
       "name": "轻恐怖合作",
       "url": "https://store.steampowered.com/search/results/?query=&start=0&count=50&category1=998&infinite=1&cc=cn&l=english&tags=1685%2C1667",
-      "total": 2383,
+      "total": 2442,
       "sampled": 99,
       "status": "ok"
     },
@@ -62,7 +62,7 @@
       "key": "sellers",
       "name": "热销游戏",
       "url": "https://store.steampowered.com/search/results/?query=&start=0&count=50&category1=998&infinite=1&cc=cn&l=english&filter=topsellers",
-      "total": 6455,
+      "total": 6932,
       "sampled": 99,
       "status": "ok"
     },
@@ -70,7 +70,7 @@
       "key": "new",
       "name": "热门新品",
       "url": "https://store.steampowered.com/search/results/?query=&start=0&count=50&category1=998&infinite=1&cc=cn&l=english&filter=popularnew",
-      "total": 357,
+      "total": 420,
       "sampled": 100,
       "status": "ok"
     },
@@ -78,12 +78,12 @@
       "key": "wishlist",
       "name": "热门愿望单",
       "url": "https://store.steampowered.com/search/results/?query=&start=0&count=50&category1=998&infinite=1&cc=cn&l=english&filter=popularwishlist",
-      "total": 5279,
+      "total": 5296,
       "sampled": 100,
       "status": "ok"
     }
   ],
-  "discovered": 665,
-  "added": 48,
-  "pending": 985
+  "discovered": 654,
+  "added": 13,
+  "pending": 998
 }
